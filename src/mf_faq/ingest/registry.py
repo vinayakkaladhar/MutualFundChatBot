@@ -81,3 +81,10 @@ def load_registry(path: Path) -> Registry:
         return Registry.model_validate(yaml.safe_load(path.read_text(encoding="utf-8")))
     except (OSError, yaml.YAMLError, ValidationError) as error:
         raise SourceError(f"{path}: {error}") from error
+
+
+def check_sources(sources, registry: Registry) -> None:
+    """Raise SourceError if data collected elsewhere has a source that is not in the registry."""
+    approved = {(source.id, source.url) for source in registry.sources}
+    if not {(source.id, source.url) for source in sources} <= approved:
+        raise SourceError("the data has a source that is not approved")

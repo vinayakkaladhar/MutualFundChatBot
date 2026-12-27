@@ -42,9 +42,23 @@ NAV changes every working day and is only as recent as the last run. Every NAV a
 
 `.github/workflows/refresh-data.yml` collects the data every day at 10:00 AM India time, once this repository is on GitHub with the file on its default branch. To run it at any other time, open the Actions tab, choose **Refresh Groww data** and select **Run workflow**. If a page is missing or looks wrong, the run fails and saves nothing.
 
-Each run lists the NAVs in its summary and saves its data for 30 days as an artifact named `groww-data`. While this repository is public, anyone signed in to GitHub can download it; see the [Groww terms risk](docs/sources.md#groww-terms-of-use-risk).
+Each run then replaces the data in `dataset/` with a commit: `index.sqlite` (the facts) and `chunks.json` (a readable copy). Earlier versions stay in the git history. The run also lists the NAVs in its summary and saves everything, embeddings included, for 30 days as an artifact named `groww-data`. While this repository is public, so is this data; see the [Groww terms risk](docs/sources.md#groww-terms-of-use-risk).
 
-**To load that data into the app automatically,** install the [GitHub CLI](https://cli.github.com), sign in once with `gh auth login`, and add this to `.env`:
+**To build the app's data from `dataset/`** without contacting Groww:
+
+```sh
+uv run python -m mf_faq.prepare
+```
+
+A host that deploys on every commit, such as Render, gets each day's data by running this in its build. This is the build command for one service that has both the backend and the page:
+
+```sh
+npm ci --prefix frontend && npm run build --prefix frontend && uv sync --locked --no-dev && uv run --no-dev python -m mf_faq.prepare
+```
+
+Start it with `uv run --no-dev uvicorn mf_faq.api:app --host 0.0.0.0 --port $PORT`.
+
+**To load new data into a running app without a deploy,** install the [GitHub CLI](https://cli.github.com), sign in once with `gh auth login`, and add this to `.env`:
 
 ```sh
 MF_FAQ_DATA_REPO=vinayakkaladhar/MutualFundChatBot

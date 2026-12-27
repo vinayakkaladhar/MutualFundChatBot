@@ -316,7 +316,7 @@ Tests that call the model cost money, so run them before release and after promp
 
 - [ ] **7.0** Before any public or commercial launch, resolve the Groww terms-of-use risk in `sources.md`.
 - [ ] **7.1** Build the container with the BGE model files included, and supply `GROQ_API_KEY` through the environment.
-- [ ] **7.2** Set `MF_FAQ_DATA_REPO` in the deployed app, with access to GitHub, so that each run of the phase 8 scheduler updates its data.
+- [ ] **7.2** Run `python -m mf_faq.prepare` in the host's build and deploy on every commit, so that each run of the phase 8 scheduler updates the deployed app.
 - [ ] **7.3** Send alerts for failed ingestion and sources older than 7 days.
 - [ ] **7.4** Write the README: setup, chosen AMC and schemes, architecture summary, known limitations and disclaimer.
 - [ ] **7.5** Document how to add a source, and roll back the index or app.
@@ -339,7 +339,9 @@ Tests that call the model cost money, so run them before release and after promp
 | Where it runs | GitHub Actions | Runs even when no one's computer is on |
 | When | Every day at 10:00 AM India time (`30 4 * * *`, because GitHub uses UTC) | Funds publish NAV in the evening, so a morning run has the previous working day's NAV. GitHub may start it late |
 | What it runs | `python -m mf_faq.ingest`, the same command used by hand | One ingestion job to test and maintain |
-| Where the data goes | An artifact named `groww-data`, kept for 30 days | Needs no write access to the repository and adds nothing to its history |
+| Where the data goes | Committed to `dataset/`, replacing the previous day's files; also an artifact named `groww-data`, kept for 30 days | The repository always holds the latest data, and a host such as Render deploys it on each commit |
+| Embeddings | Not committed; `python -m mf_faq.prepare` builds them from `dataset/` | They are large, change every day and can be rebuilt |
+| Write access | Only a separate, short `publish` job has it | The job that installs packages and reads web pages cannot change the repository |
 | Secrets | None | Ingestion does not use Groq |
 
 **Each run does the whole ingestion job**
@@ -350,13 +352,13 @@ Tests that call the model cost money, so run them before release and after promp
 4. Compare the facts with the previous run and warn about large changes.
 5. Build the SQLite index, the embeddings in ChromaDB and `chunks.json`.
 6. List each NAV and its date in the run's summary.
-7. Save the new data. If any earlier step fails, nothing is saved and the last good artifact stays available.
+7. Save the new data as an artifact, then commit it to `dataset/`. If any earlier step fails, nothing is saved and the last good data stays in place.
 
 **Work**
 
 - [x] **8.1** Add the workflow with a daily schedule and a **Run workflow** button.
 - [x] **8.2** Run the entire ingestion job, not only the NAV update.
-- [x] **8.3** Give it read-only access to the repository, and allow only one run at a time.
+- [x] **8.3** Allow only one run at a time, and give write access only to the job that commits the data.
 - [x] **8.4** Keep the previous data between runs, so that large changes are flagged.
 - [x] **8.5** Show warnings and NAVs in the run's summary.
 - [x] **8.6** Save the index, ChromaDB and chunks together as one artifact.
@@ -366,6 +368,8 @@ Tests that call the model cost money, so run them before release and after promp
 - [x] **8.10** Load each day's data into the app automatically. *With `MF_FAQ_DATA_REPO` set, the app checks GitHub when it starts and every hour (`download.py`). It needs the GitHub CLI, signed in. It is off by default, and off on the project owner's computer, where nothing should run daily. Turn it on where the app is hosted.*
 - [x] **8.11** Accept data only from this workflow on `main`, never by artifact name alone. *In a public repository, a stranger's pull request can create an artifact with the same name.*
 - [x] **8.12** Check downloaded data as at startup, and keep the current data if anything is wrong.
+- [x] **8.13** Commit each day's facts and chunks to `dataset/`, replacing the previous ones.
+- [x] **8.14** Add `python -m mf_faq.prepare`, which builds the app's data from `dataset/` without contacting Groww.
 
 **Tests**
 
@@ -383,7 +387,8 @@ Tests that call the model cost money, so run them before release and after promp
 
 **Limits**
 
-- GitHub pauses schedules in public repositories after 60 days without repository activity. Someone must turn the workflow back on in the Actions tab.
+- GitHub pauses schedules in public repositories after 60 days without repository activity. The daily commits should prevent this, unless runs keep failing.
+- Each daily commit makes a host with automatic deploys rebuild the app.
 - While the repository is public, anyone signed in to GitHub can download the data. This is part of the Groww terms risk in 7.0.
 
 ## Risks to watch

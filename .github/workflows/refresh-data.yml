@@ -64,3 +64,29 @@ jobs:
             data/chroma
           if-no-files-found: error
           retention-days: 30
+
+  # Separate, so that only this short job can write to the repository.
+  publish:
+    needs: ingest
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: groww-data
+          path: ${{ runner.temp }}/groww-data
+      - name: Replace the data in the repository
+        run: |
+          mkdir -p dataset
+          cp "$RUNNER_TEMP/groww-data/index.sqlite" "$RUNNER_TEMP/groww-data/chunks.json" dataset/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dataset
+          git diff --cached --quiet && exit 0
+          git commit -m "Update Groww data, $(TZ=Asia/Kolkata date +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main

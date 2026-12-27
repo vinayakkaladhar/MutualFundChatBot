@@ -23,7 +23,7 @@ from mf_faq.config import get_settings
 from mf_faq.embed import BgeEmbedder, Embedder
 from mf_faq.ingest.errors import SourceError
 from mf_faq.ingest.job import only_one_job
-from mf_faq.ingest.registry import Registry, load_registry
+from mf_faq.ingest.registry import Registry, check_sources, load_registry
 from mf_faq.retrieve import check_index, load_index
 from mf_faq.vectors import Vectors, remove_old_vectors, vectors_folder, vectors_path
 
@@ -98,7 +98,7 @@ def _publish(new: Path, index_path: Path, registry: Registry, embedder: Embedder
     """Check the downloaded data as the app does at startup, then move it into place."""
     index = load_index(new)
     check_index(index, registry)
-    _check_sources(index.sources, registry)
+    check_sources(index.sources, registry)
     load_chunks(chunks_path(new), index)
     vectors = Vectors(vectors_path(new), embedder.version)
     try:
@@ -119,12 +119,6 @@ def _publish(new: Path, index_path: Path, registry: Registry, embedder: Embedder
         os.replace(chunks_path(new), chunks_path(index_path))
         remove_old_vectors(root)
     return True
-
-
-def _check_sources(sources, registry: Registry) -> None:
-    approved = {(source.id, source.url) for source in registry.sources}
-    if not {(source.id, source.url) for source in sources} <= approved:
-        raise SourceError("the downloaded data has a source that is not approved")
 
 
 def keep_updated(

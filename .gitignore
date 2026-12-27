@@ -9,6 +9,9 @@ data/
 *.sqlite-*
 *.log
 
+# The latest data, committed every day by GitHub Actions
+!dataset/index.sqlite
+
 # Frontend
 frontend/node_modules/
 src/mf_faq/static/
