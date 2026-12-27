@@ -1,0 +1,34 @@
+{"id": "tuning-001", "question": "how much does HDFC Large Cap keep for running costs", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["expense_ratio"]}}
+{"id": "tuning-002", "question": "what cut does the fund house take in HDFC Multi Cap", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["expense_ratio"]}}
+{"id": "tuning-003", "question": "HDFC Silver ETF FoF saal ka kitna kat ta hai", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["expense_ratio"]}}
+{"id": "tuning-004", "question": "annual running charge HDFC Mid Cap", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["expense_ratio"]}}
+{"id": "tuning-005", "question": "if I pull money out early from HDFC Large Cap is there a deduction", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["exit_load"]}}
+{"id": "tuning-006", "question": "HDFC Mid Cap jaldi paisa nikala to kitna katega", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["exit_load"]}}
+{"id": "tuning-007", "question": "what happens when I leave HDFC Silver ETF FoF after ten days", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["exit_load"]}}
+{"id": "tuning-008", "question": "early leaving fine for HDFC Multi Cap", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["exit_load"]}}
+{"id": "tuning-009", "question": "lowest figure I can put in every month in HDFC Multi Cap", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["min_sip"]}}
+{"id": "tuning-010", "question": "HDFC Small Cap har mahine kitne se shuru", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["min_sip"]}}
+{"id": "tuning-011", "question": "tiniest regular instalment for HDFC Large Cap", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["min_sip"]}}
+{"id": "tuning-012", "question": "putting everything at once in HDFC Mid Cap, from what amount", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["min_lump_sum"]}}
+{"id": "tuning-013", "question": "single shot amount allowed in HDFC Silver ETF FoF", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["min_lump_sum"]}}
+{"id": "tuning-014", "question": "HDFC Small Cap ek saath kitna dalna padega", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["min_lump_sum"]}}
+{"id": "tuning-015", "question": "how dangerous is HDFC Silver ETF FoF rated", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["riskometer"]}}
+{"id": "tuning-016", "question": "HDFC Large Cap mein khatra kitna hai", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["riskometer"]}}
+{"id": "tuning-017", "question": "volatility label of HDFC Mid Cap", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["riskometer"]}}
+{"id": "tuning-018", "question": "what is HDFC Small Cap compared to", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["benchmark"]}}
+{"id": "tuning-019", "question": "HDFC Mid Cap follows whose movement", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["benchmark"]}}
+{"id": "tuning-020", "question": "reference index HDFC Silver ETF FoF", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["benchmark"]}}
+{"id": "tuning-021", "question": "can I get my money back from HDFC Large Cap any day", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["lock_in", "exit_load"]}}
+{"id": "tuning-022", "question": "HDFC Small Cap kitne saal ke liye band hai", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["lock_in"]}}
+{"id": "tuning-023", "question": "is HDFC Multi Cap closed for some years", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["lock_in"]}}
+{"id": "tuning-024", "question": "who runs HDFC Mid Cap", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["fund_manager"]}}
+{"id": "tuning-025", "question": "which companies does HDFC Small Cap own", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["holdings"]}}
+{"id": "tuning-026", "question": "HDFC Large Cap office address", "expected": {"scheme_id": "hdfc-large-cap", "fields": []}}
+{"id": "tuning-027", "question": "how do I change my bank for HDFC Multi Cap", "expected": {"scheme_id": "hdfc-multi-cap", "fields": []}}
+{"id": "tuning-028", "question": "weather forecast HDFC Mid Cap", "expected": {"scheme_id": "hdfc-mid-cap", "fields": []}}
+{"id": "tuning-029", "question": "when was HDFC Silver ETF FoF started", "expected": {"scheme_id": "hdfc-silver-fof", "fields": []}}
+{"id": "tuning-030", "question": "HDFC Small Cap customer care", "expected": {"scheme_id": "hdfc-small-cap", "fields": []}}
+{"id": "tuning-031", "question": "tell me a joke about HDFC Large Cap", "expected": {"scheme_id": "hdfc-large-cap", "fields": []}}
+{"id": "tuning-032", "question": "how many investors are in HDFC Multi Cap", "expected": {"scheme_id": "hdfc-multi-cap", "fields": []}}
+{"id": "tuning-033", "question": "HDFC Mid Cap app not opening", "expected": {"scheme_id": "hdfc-mid-cap", "fields": []}}
+{"id": "tuning-034", "question": "is HDFC Large Cap listed abroad", "expected": {"scheme_id": "hdfc-large-cap", "fields": []}}

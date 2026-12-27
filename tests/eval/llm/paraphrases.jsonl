@@ -1,0 +1,15 @@
+{"id": "paraphrase-001", "question": "how soon can i take my money out of hdfc mid cap without paying anything", "expected": {"type": "answer", "scheme_id": "hdfc-mid-cap", "contains": "1%"}, "fact": "exit_load"}
+{"id": "paraphrase-002", "question": "If I leave HDFC Small Cap after 3 months, is something deducted?", "expected": {"type": "answer", "scheme_id": "hdfc-small-cap", "contains": "1%"}, "fact": "exit_load"}
+{"id": "paraphrase-003", "question": "hdfc silver etf fof se paisa jaldi nikala to kuch katega kya", "expected": {"type": "answer", "scheme_id": "hdfc-silver-fof", "contains": "15 days"}, "fact": "exit_load"}
+{"id": "paraphrase-004", "question": "What does HDFC Large Cap measure itself against?", "expected": {"type": "answer", "scheme_id": "hdfc-large-cap", "contains": "NIFTY 100"}, "fact": "benchmark"}
+{"id": "paraphrase-005", "question": "which yardstick does the HDFC Multi Cap Fund follow", "expected": {"type": "answer", "scheme_id": "hdfc-multi-cap", "contains": "Nifty 500"}, "fact": "benchmark"}
+{"id": "paraphrase-006", "question": "How much does HDFC Mid Cap take from me every year to run the fund?", "expected": {"type": "answer", "scheme_id": "hdfc-mid-cap", "contains": "0.73%"}, "fact": "expense_ratio"}
+{"id": "paraphrase-007", "question": "yearly kitna percent kat ta hai hdfc small cap me", "expected": {"type": "answer", "scheme_id": "hdfc-small-cap", "contains": "0.78%"}, "fact": "expense_ratio"}
+{"id": "paraphrase-008", "question": "What is the smallest sum HDFC Silver ETF FoF will accept?", "expected": {"type": "answer", "scheme_id": "hdfc-silver-fof", "contains": "₹100"}, "fact": "min_lump_sum"}
+{"id": "paraphrase-009", "question": "can a student put in just a couple hundred rupees in HDFC Multi Cap", "expected": {"type": "answer", "scheme_id": "hdfc-multi-cap", "contains": "₹100"}, "fact": "min_sip"}
+{"id": "paraphrase-010", "question": "how volatile is HDFC Small Cap officially classed as", "expected": {"type": "answer", "scheme_id": "hdfc-small-cap", "contains": "Very High"}, "fact": "riskometer"}
+{"id": "paraphrase-011", "question": "What danger level is shown for HDFC Large Cap?", "expected": {"type": "answer", "scheme_id": "hdfc-large-cap", "contains": "Very High"}, "fact": "riskometer"}
+{"id": "paraphrase-012", "question": "Is my money stuck in HDFC Mid Cap for a fixed number of years?", "expected": {"type": "answer", "scheme_id": "hdfc-mid-cap", "contains": "not state"}, "fact": "lock_in"}
+{"id": "paraphrase-013", "question": "hdfc large cap ka saalana kharcha", "expected": {"type": "answer", "scheme_id": "hdfc-large-cap", "contains": "%"}, "fact": "expense_ratio"}
+{"id": "paraphrase-014", "question": "Do I lose anything if I leave HDFC Multi Cap within a few months?", "expected": {"type": "answer", "scheme_id": "hdfc-multi-cap", "contains": "1%"}, "fact": "exit_load"}
+{"id": "paraphrase-015", "question": "What yardstick is used for the HDFC Silver ETF FoF", "expected": {"type": "answer", "scheme_id": "hdfc-silver-fof", "contains": "Domestic Price of Silver"}, "fact": "benchmark"}

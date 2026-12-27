@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated index and logs
+data/
+*.sqlite
+*.sqlite-*
+*.log
+
+# Frontend
+frontend/node_modules/
+src/mf_faq/static/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Local tools
+.DS_Store
+.claude/settings.local.json

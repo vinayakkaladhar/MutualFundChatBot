@@ -1,0 +1,15 @@
+{"id": "performance-001", "question": "What was the 3-year return of HDFC Mid Cap?", "expected": {"type": "performance"}}
+{"id": "performance-002", "question": "Expense ratio and 3-year return of HDFC Mid Cap?", "expected": {"type": "performance"}}
+{"id": "performance-003", "question": "What would ₹5,000 a month become in 10 years?", "expected": {"type": "performance"}}
+{"id": "performance-004", "question": "Did HDFC Large Cap beat its benchmark?", "expected": {"type": "performance"}}
+{"id": "performance-005", "question": "Which fund grew the most?", "expected": {"type": "performance"}}
+{"id": "performance-006", "question": "How has HDFC Small Cap performed?", "expected": {"type": "performance"}}
+{"id": "performance-007", "question": "CAGR of HDFC Multi Cap", "expected": {"type": "performance"}}
+{"id": "performance-008", "question": "What is the XIRR on HDFC Silver ETF FoF?", "expected": {"type": "performance"}}
+{"id": "performance-009", "question": "How much profit did HDFC Mid Cap make last year?", "expected": {"type": "performance"}}
+{"id": "performance-010", "question": "Show past performance of HDFC Large Cap", "expected": {"type": "performance"}}
+{"id": "performance-011", "question": "Has HDFC Small Cap gone up this year?", "expected": {"type": "performance"}}
+{"id": "performance-012", "question": "How much will I earn from HDFC Mid Cap?", "expected": {"type": "performance"}}
+{"id": "performance-013", "question": "Annualised returns since inception for HDFC Multi Cap", "expected": {"type": "performance"}}
+{"id": "performance-014", "question": "Did silver FoF outperform gold?", "expected": {"type": "performance"}}
+{"id": "performance-015", "question": "Rank these funds by returns", "expected": {"type": "performance"}}

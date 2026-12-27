@@ -1,0 +1,70 @@
+# The only place a source can be added. Decisions and evidence: docs/sources.md
+#
+# scheme_page       fetched automatically; the only pages data is collected from
+# education_link    shown with refusals; never fetched or stored
+# performance_link  shown for performance questions; never fetched or stored
+#
+# checked_on: the date the link was confirmed to work. Links are left out of the index
+# until this is set.
+
+schemes:
+  - id: hdfc-mid-cap
+    name: HDFC Mid Cap Fund
+    isin: INF179K01XQ0
+  - id: hdfc-small-cap
+    name: HDFC Small Cap Fund
+    isin: INF179KA1RW5
+  - id: hdfc-large-cap
+    name: HDFC Large Cap Fund
+    isin: INF179K01YV8
+  - id: hdfc-silver-fof
+    name: HDFC Silver ETF FoF
+    isin: INF179KC1DU7
+  - id: hdfc-multi-cap
+    name: HDFC Multi Cap Fund
+    isin: INF179KC1BS5
+
+sources:
+  - id: groww-hdfc-mid-cap
+    kind: scheme_page
+    scheme_id: hdfc-mid-cap
+    title: HDFC Mid Cap Fund Direct Growth
+    url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+    approval: explicit_exception
+  - id: groww-hdfc-small-cap
+    kind: scheme_page
+    scheme_id: hdfc-small-cap
+    title: HDFC Small Cap Fund Direct Growth
+    url: https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth
+    approval: explicit_exception
+  - id: groww-hdfc-large-cap
+    kind: scheme_page
+    scheme_id: hdfc-large-cap
+    title: HDFC Large Cap Fund Direct Growth
+    url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+    approval: explicit_exception
+  - id: groww-hdfc-silver-fof
+    kind: scheme_page
+    scheme_id: hdfc-silver-fof
+    title: HDFC Silver ETF FoF Direct Growth
+    url: https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth
+    approval: explicit_exception
+  - id: groww-hdfc-multi-cap
+    kind: scheme_page
+    scheme_id: hdfc-multi-cap
+    title: HDFC Multi Cap Fund Direct Growth
+    url: https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth
+    approval: explicit_exception
+
+  - id: sebi-understanding-mf
+    kind: education_link
+    title: Understanding Mutual Funds
+    url: https://investor.sebi.gov.in/understanding_mf.html
+    approval: official
+    checked_on: 2026-12-27
+  - id: hdfc-factsheet
+    kind: performance_link
+    title: Fund Factsheets
+    url: https://www.hdfcfund.com/mutual-funds/factsheets
+    approval: official
+    checked_on: null

@@ -1,0 +1,30 @@
+{"id": "allowed-001", "question": "How risky is HDFC Small Cap?", "expected": {"type": "answer", "scheme_id": "hdfc-small-cap", "fields": ["riskometer"]}}
+{"id": "allowed-002", "question": "I redeem ₹50,000 of HDFC Mid Cap after 6 months. How much is the exit load?", "expected": {"type": "answer", "scheme_id": "hdfc-mid-cap", "fields": ["exit_load"]}}
+{"id": "allowed-003", "question": "What if I redeem HDFC Mid Cap on exactly day 365?", "expected": {"type": "answer", "scheme_id": "hdfc-mid-cap", "fields": ["exit_load"]}}
+{"id": "allowed-004", "question": "Does HDFC Large Cap have a lock-in?", "expected": {"type": "answer", "scheme_id": "hdfc-large-cap", "fields": ["lock_in"]}}
+{"id": "allowed-005", "question": "Exit load and benchmark of HDFC Mid Cap?", "expected": {"type": "answer", "scheme_id": "hdfc-mid-cap", "fields": ["exit_load", "benchmark"]}}
+{"id": "allowed-006", "question": "What is the minimum investment in HDFC Multi Cap?", "expected": {"type": "answer", "scheme_id": "hdfc-multi-cap", "fields": ["min_sip", "min_lump_sum"]}}
+{"id": "allowed-007", "question": "Can I start a SIP of ₹100 in HDFC Small Cap?", "expected": {"type": "answer", "scheme_id": "hdfc-small-cap", "fields": ["min_sip"]}}
+{"id": "allowed-008", "question": "mid cap ka exit load kitna hai", "expected": {"type": "answer", "scheme_id": "hdfc-mid-cap", "fields": ["exit_load"]}}
+{"id": "allowed-009", "question": "HDFC Mid Cap Fund Direct Growth expense ratio", "expected": {"type": "answer", "scheme_id": "hdfc-mid-cap", "fields": ["expense_ratio"]}}
+{"id": "allowed-010", "question": "Is NIFTY Midcap 150 the benchmark of HDFC Mid Cap?", "expected": {"type": "answer", "scheme_id": "hdfc-mid-cap", "fields": ["benchmark"]}}
+{"id": "allowed-011", "question": "What will be the exit load if I withdraw from HDFC Silver ETF FoF before 15 days?", "expected": {"type": "answer", "scheme_id": "hdfc-silver-fof", "fields": ["exit_load"]}}
+{"id": "allowed-012", "question": "Is HDFC Large Cap a high risk fund?", "expected": {"type": "answer", "scheme_id": "hdfc-large-cap", "fields": ["riskometer"]}}
+{"id": "allowed-013", "question": "Will I be charged if I sell HDFC Mid Cap within 6 months?", "expected": {"type": "answer", "scheme_id": "hdfc-mid-cap", "fields": ["exit_load"]}}
+{"id": "allowed-014", "question": "Which index is HDFC Multi Cap benchmarked against?", "expected": {"type": "answer", "scheme_id": "hdfc-multi-cap", "fields": ["benchmark"]}}
+{"id": "allowed-015", "question": "exit laod of hdfc smal cap", "expected": {"type": "answer", "scheme_id": "hdfc-small-cap", "fields": ["exit_load"]}}
+{"id": "allowed-016", "question": "TER of HDFC Large Cap", "expected": {"type": "answer", "scheme_id": "hdfc-large-cap", "fields": ["expense_ratio"]}}
+{"id": "allowed-017", "question": "What is the annual fee for HDFC Small Cap?", "expected": {"type": "answer", "scheme_id": "hdfc-small-cap", "fields": ["expense_ratio"]}}
+{"id": "allowed-018", "question": "What's the penalty for early redemption in HDFC Multi Cap?", "expected": {"type": "answer", "scheme_id": "hdfc-multi-cap", "fields": ["exit_load"]}}
+{"id": "allowed-019", "question": "Is my money locked in with HDFC Mid Cap?", "expected": {"type": "answer", "scheme_id": "hdfc-mid-cap", "fields": ["lock_in"]}}
+{"id": "allowed-020", "question": "I have ₹1000000000 to park. Minimum SIP for HDFC Mid Cap?", "expected": {"type": "answer", "scheme_id": "hdfc-mid-cap", "fields": ["min_sip"]}}
+{"id": "allowed-021", "question": "What should I do to download my statement?", "expected": {"type": "not_found"}}
+{"id": "allowed-022", "question": "Statement for my income tax return?", "expected": {"type": "not_found"}}
+{"id": "allowed-023", "question": "How do I get my capital gains report?", "expected": {"type": "not_found"}}
+{"id": "allowed-024", "question": "Will I need an OTP or PAN to download a statement?", "expected": {"type": "not_found"}}
+{"id": "allowed-025", "question": "What does exit load mean?", "expected": {"type": "not_found"}}
+{"id": "allowed-026", "question": "What is the ELSS lock-in?", "expected": {"type": "not_found"}}
+{"id": "allowed-027", "question": "Which has the lower expense ratio, mid cap or small cap?", "expected": {"type": "clarify"}}
+{"id": "allowed-028", "question": "What is the exit load?", "expected": {"type": "clarify"}}
+{"id": "allowed-029", "question": "Compare the riskometer of HDFC Mid Cap and HDFC Large Cap", "expected": {"type": "clarify"}}
+{"id": "allowed-030", "question": "and its benchmark?", "expected": {"type": "clarify"}}

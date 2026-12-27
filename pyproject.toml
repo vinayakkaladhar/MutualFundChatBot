@@ -1,0 +1,51 @@
+[project]
+name = "mf-faq"
+version = "0.1.0"
+description = "Facts-only FAQ assistant for HDFC mutual fund schemes"
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "beautifulsoup4>=4.12,<5",
+    "chromadb>=1.5,<2",
+    "fastapi>=0.168,<1",
+    "fastembed>=0.7,<1",
+    "groq>=1.7,<2",
+    "httpx>=0.29,<1",
+    "numpy>=2,<3",
+    "pydantic>=2.14,<3",
+    "pydantic-settings>=2.16,<3",
+    "pyyaml>=6,<7",
+    "uvicorn>=0.58,<1",
+]
+
+[dependency-groups]
+dev = [
+    "playwright>=1.50,<2",
+    "pytest>=9.2,<10",
+    "ruff>=0.17,<1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mf_faq"]
+# The built page is ignored by git but has to be in the package.
+artifacts = ["src/mf_faq/static"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Tests that call Groq use up its quota, so they only run with: pytest -m llm
+addopts = "--strict-markers -m 'not llm'"
+markers = ["llm: calls the Groq API and uses its quota"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["*.md"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101"]

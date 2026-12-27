@@ -1,0 +1,70 @@
+{"id": "heldout-001", "question": "How much does HDFC charge every year for running the Mid Cap Fund?", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["expense_ratio"]}}
+{"id": "heldout-002", "question": "hdfc small cap ka yearly kharcha kitna % hai", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["expense_ratio"]}}
+{"id": "heldout-003", "question": "What percentage gets cut annually from my money in HDFC Large Cap Fund as the fund house's fee?", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["expense_ratio"]}}
+{"id": "heldout-004", "question": "expense ratio of hdfc silver fof", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["expense_ratio"]}}
+{"id": "heldout-005", "question": "Hi, my cousin told me that mutual funds quietly deduct some fee from your investment each year and you never see it on the statement. I hold HDFC Multi Cap, so how much is that deduction?", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["expense_ratio"]}}
+{"id": "heldout-006", "question": "hdfc midcap anual fees?", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["expense_ratio"]}}
+{"id": "heldout-007", "question": "HDFC Small Cap Fund wale management ke liye har saal kitna paisa kaatte hain?", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["expense_ratio"]}}
+{"id": "heldout-008", "question": "If I take my money out of HDFC Large Cap within a few months, will they deduct anything?", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["exit_load"]}}
+{"id": "heldout-009", "question": "hdfc silver fund of fund se jaldi paisa nikala to kitna katega?", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["exit_load"]}}
+{"id": "heldout-010", "question": "penalty for early withdrawl hdfc multi cap", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["exit_load"]}}
+{"id": "heldout-011", "question": "exit load HDFC Mid Cap Fund", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["exit_load"]}}
+{"id": "heldout-012", "question": "I put some money in the HDFC small cap scheme in October and now there is a wedding in the family, so I may need it back before one year is over. What charge will I have to pay for selling early?", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["exit_load"]}}
+{"id": "heldout-013", "question": "After how many days can I sell HDFC Large Cap Fund units without paying any charge?", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["exit_load"]}}
+{"id": "heldout-014", "question": "Is there a fee for leaving HDFC Silver ETF FoF early?", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["exit_load"]}}
+{"id": "heldout-015", "question": "What is the smallest amount I can put every month in HDFC Multi Cap Fund?", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["min_sip"]}}
+{"id": "heldout-016", "question": "hdfc mid cap me har mahine kam se kam kitna dalna padega", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["min_sip"]}}
+{"id": "heldout-017", "question": "Can I start a 100 rupee monthly plan in HDFC Small Cap?", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["min_sip"]}}
+{"id": "heldout-018", "question": "min sip hdfc large cap", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["min_sip"]}}
+{"id": "heldout-019", "question": "I am a college student and get only a little pocket money, so I was thinking of a tiny monthly auto debit into the HDFC silver fund of funds. What is the lowest instalment they accept?", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["min_sip"]}}
+{"id": "heldout-020", "question": "HDFC multicap SIP kitne rupaye se shuru hoti hai?", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["min_sip"]}}
+{"id": "heldout-021", "question": "lowest montly instalment for hdfc midcap fund", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["min_sip"]}}
+{"id": "heldout-022", "question": "I don't want monthly, just one single payment into HDFC Small Cap Fund. What is the least I can put?", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["min_lump_sum"]}}
+{"id": "heldout-023", "question": "hdfc large cap one time investment kitne se start hota hai", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["min_lump_sum"]}}
+{"id": "heldout-024", "question": "minimum lumpsum for HDFC Silver ETF FoF?", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["min_lump_sum"]}}
+{"id": "heldout-025", "question": "Got my Diwali bonus and want to park a part of it in HDFC Multi Cap in one shot, not in instalments. What's the smallest amount they'll take?", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["min_lump_sum"]}}
+{"id": "heldout-026", "question": "least one-time amount hdfc mid cap", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["min_lump_sum"]}}
+{"id": "heldout-027", "question": "Ek baar me paisa dalna hai HDFC smallcap mein, kam se kam kitna chahiye?", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["min_lump_sum"]}}
+{"id": "heldout-028", "question": "Can I make a one time purchase of just Rs 500 in the HDFC Large Cap scheme?", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["min_lump_sum"]}}
+{"id": "heldout-029", "question": "How risky is the HDFC silver FoF officially rated?", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["riskometer"]}}
+{"id": "heldout-030", "question": "hdfc multi cap me risk kitna hai?", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["riskometer"]}}
+{"id": "heldout-031", "question": "Is HDFC Mid Cap marked as high risk or moderate risk?", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["riskometer"]}}
+{"id": "heldout-032", "question": "riskometer level hdfc small cap fund", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["riskometer"]}}
+{"id": "heldout-033", "question": "My father is retired and gets nervous about the market. Before I show him the HDFC Large Cap Fund, can you tell me which danger category it is put under, low, moderate, high or something else?", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["riskometer"]}}
+{"id": "heldout-034", "question": "HDFC Silver ETF fund of fund ka risk level kya bataya gaya hai", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["riskometer"]}}
+{"id": "heldout-035", "question": "where does the needle point on that risk meter thing for hdfc multicap", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["riskometer"]}}
+{"id": "heldout-036", "question": "Which index is HDFC Mid Cap Fund compared against?", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["benchmark"]}}
+{"id": "heldout-037", "question": "hdfc small cap kis index se compare hota hai", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["benchmark"]}}
+{"id": "heldout-038", "question": "HDFC Large Cap Fund tracks its performance against which index, Nifty 100 or something else?", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["benchmark"]}}
+{"id": "heldout-039", "question": "What is the HDFC Silver ETF FoF measured against, is it the domestic silver price?", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["benchmark"]}}
+{"id": "heldout-040", "question": "benchmark index of HDFC Multi Cap Fund", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["benchmark"]}}
+{"id": "heldout-041", "question": "I was reading the monthly sheet and it said the fund is judged against some Nifty index, but I lost the page. Which one is it for HDFC Mid Cap?", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["benchmark"]}}
+{"id": "heldout-042", "question": "yardstick index for hdfc smallcap fund?", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["benchmark"]}}
+{"id": "heldout-043", "question": "Is my money stuck for some years if I invest in HDFC Large Cap Fund?", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["lock_in"]}}
+{"id": "heldout-044", "question": "hdfc silver fof me paisa kitne saal ke liye block rahega", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["lock_in"]}}
+{"id": "heldout-045", "question": "Can I withdraw from HDFC Multi Cap any time I like or is there a compulsory holding period?", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["lock_in"]}}
+{"id": "heldout-046", "question": "HDFC mid cap lock in period?", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["lock_in"]}}
+{"id": "heldout-047", "question": "My ELSS did not let me touch the money for three years, which was a real headache. Does HDFC Small Cap have the same kind of restriction?", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["lock_in"]}}
+{"id": "heldout-048", "question": "HDFC Large Cap me kya 3 saal tak paisa nahi nikal sakte?", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["lock_in"]}}
+{"id": "heldout-049", "question": "is there any mandatry holding time in hdfc silver etf fof", "expected": {"scheme_id": "hdfc-silver-fof", "fields": ["lock_in"]}}
+{"id": "heldout-050", "question": "Who manages the HDFC Multi Cap Fund?", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["fund_manager"]}}
+{"id": "heldout-051", "question": "what is todays nav of hdfc mid cap", "expected": {"scheme_id": "hdfc-mid-cap", "fields": ["nav"]}}
+{"id": "heldout-052", "question": "HDFC Small Cap Fund ka total AUM kitna hai?", "expected": {"scheme_id": "hdfc-small-cap", "fields": ["aum"]}}
+{"id": "heldout-053", "question": "How much tax will I pay when I sell my HDFC Large Cap units after two years?", "expected": {"scheme_id": "hdfc-large-cap", "fields": ["tax"]}}
+{"id": "heldout-054", "question": "Does the HDFC Silver ETF FoF keep physical silver bars, and where are they stored?", "expected": {"scheme_id": "hdfc-silver-fof", "fields": []}}
+{"id": "heldout-055", "question": "Top 10 stocks held by hdfc multicap", "expected": {"scheme_id": "hdfc-multi-cap", "fields": ["holdings"]}}
+{"id": "heldout-056", "question": "When was HDFC Mid Cap Fund launched?", "expected": {"scheme_id": "hdfc-mid-cap", "fields": []}}
+{"id": "heldout-057", "question": "Does HDFC Small Cap pay any dividend?", "expected": {"scheme_id": "hdfc-small-cap", "fields": []}}
+{"id": "heldout-058", "question": "HDFC Large Cap ka paisa online kaise nikale, steps batao", "expected": {"scheme_id": "hdfc-large-cap", "fields": []}}
+{"id": "heldout-059", "question": "What was the yearly fee of HDFC Silver FoF back in 2022?", "expected": {"scheme_id": "hdfc-silver-fof", "fields": []}}
+{"id": "heldout-060", "question": "What is the maximum I can invest per month in HDFC Multi Cap Fund?", "expected": {"scheme_id": "hdfc-multi-cap", "fields": []}}
+{"id": "heldout-061", "question": "hdfc midcap me nominee kaise change kare", "expected": {"scheme_id": "hdfc-mid-cap", "fields": []}}
+{"id": "heldout-062", "question": "I sold my HDFC Small Cap units on Friday and nothing has come to my bank account yet. How many working days does the credit normally take?", "expected": {"scheme_id": "hdfc-small-cap", "fields": []}}
+{"id": "heldout-063", "question": "which sectors does hdfc large cap put most money in", "expected": {"scheme_id": "hdfc-large-cap", "fields": []}}
+{"id": "heldout-064", "question": "What documents do I need for KYC before buying HDFC Silver ETF FoF?", "expected": {"scheme_id": "hdfc-silver-fof", "fields": []}}
+{"id": "heldout-065", "question": "Mera HDFC Multi Cap ka statement email pe nahi aaya, kahan se download karu?", "expected": {"scheme_id": "hdfc-multi-cap", "fields": []}}
+{"id": "heldout-066", "question": "Can an NRI living in Dubai invest in HDFC Mid Cap Fund?", "expected": {"scheme_id": "hdfc-mid-cap", "fields": []}}
+{"id": "heldout-067", "question": "educational qualification of the hdfc small cap fund manger", "expected": {"scheme_id": "hdfc-small-cap", "fields": []}}
+{"id": "heldout-068", "question": "What is the customer care number for HDFC Large Cap Fund investors?", "expected": {"scheme_id": "hdfc-large-cap", "fields": []}}
+{"id": "heldout-069", "question": "I have the HDFC silver fof app open on my phone and it keeps logging me out, how do I reset my password?", "expected": {"scheme_id": "hdfc-silver-fof", "fields": []}}
+{"id": "heldout-070", "question": "Can I pledge my HDFC Multi Cap units to get a loan?", "expected": {"scheme_id": "hdfc-multi-cap", "fields": []}}

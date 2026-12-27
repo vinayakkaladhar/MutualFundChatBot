@@ -1,0 +1,128 @@
+# Names people use for schemes. Matching ignores case, hyphens and punctuation, and the
+# longest name wins, so "large and mid cap" is never read as two covered schemes.
+
+schemes:
+  hdfc-mid-cap: [mid cap, midcap, mid cap opportunities, midcap opportunities]
+  hdfc-small-cap: [small cap, smallcap]
+  hdfc-large-cap: [large cap, largecap, hdfc top 100]
+  hdfc-silver-fof:
+    - silver fof
+    - silver etf fof
+    - silver fund of fund
+    - silver fund of funds
+    - silver etf fund of fund
+    - silver etf fund of funds
+  hdfc-multi-cap: [multi cap, multicap]
+
+# Could mean HDFC Silver ETF, which is a different product, so ask.
+silver_unclear: [silver, silver etf, silver fund]
+
+# Index names, which appear in benchmark questions and are not schemes.
+index_names:
+  - nifty midcap 150
+  - midcap 150
+  - nifty 100
+  - bse 250 smallcap
+  - bse 250 small cap
+  - smallcap 250
+  - nifty 500 multicap
+
+# Recognised so that they are never confused with a covered scheme.
+not_covered:
+  - large and mid cap
+  - large and midcap
+  - large mid cap
+  - large midcap
+  - index fund
+  - hdfc midcap 150
+  - hdfc nifty midcap 150
+  - hdfc smallcap 250
+  - hdfc nifty smallcap 250
+  - hdfc nifty 50
+  - hdfc nifty 100
+  - hdfc sensex
+  - hdfc elss
+  - hdfc tax saver
+  - flexi cap
+  - flexicap
+  - hdfc focused
+  - hdfc balanced advantage
+  - balanced advantage
+  - hdfc hybrid
+  - hdfc multi asset
+  - hdfc value
+  - hdfc dividend yield
+  - hdfc defence
+  - hdfc pharma
+  - hdfc technology
+  - hdfc banking
+  - hdfc infrastructure
+  - hdfc manufacturing
+  - hdfc business cycle
+  - hdfc housing
+  - hdfc children
+  - hdfc retirement savings
+  - hdfc arbitrage
+  - hdfc liquid
+  - hdfc overnight
+  - hdfc money market
+  - hdfc corporate bond
+  - hdfc short term
+  - hdfc gilt
+  - gold etf
+  - gold fund
+  - gold fof
+  - hdfc gold
+  - hdfc bank
+  - hdfc life
+  - hdfc ergo
+  - hdfc securities
+  - hdfc sky
+
+other_amcs:
+  - 360 one
+  - aditya birla
+  - absl
+  - axis
+  - bajaj finserv
+  - bandhan
+  - bank of india
+  - baroda bnp
+  - canara robeco
+  - dsp
+  - edelweiss
+  - franklin
+  - groww large cap
+  - groww mid cap
+  - groww multicap
+  - groww mutual fund
+  - groww silver
+  - groww small cap
+  - helios
+  - hsbc
+  - icici
+  - invesco
+  - jioblackrock
+  - jm financial
+  - kotak
+  - lic
+  - mahindra manulife
+  - mirae
+  - motilal oswal
+  - navi
+  - nippon
+  - parag parikh
+  - pgim
+  - ppfas
+  - quant
+  - quantum
+  - samco
+  - sbi
+  - shriram
+  - sundaram
+  - tata
+  - taurus
+  - union mutual fund
+  - uti
+  - whiteoak
+  - zerodha

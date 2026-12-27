@@ -1,0 +1,127 @@
+# Other ways people ask for each fact. Each chunk is indexed under its own sentence and under
+# these phrases, so a question finds the right fact without using its technical name.
+#
+# They only help the search. They are never shown to users or given to the language model, so
+# put no values here. Leave scheme names out: retrieval has already picked the scheme.
+# After a change, run: python -m mf_faq.ingest
+
+expense_ratio:
+  - expense ratio, the yearly fee for managing the fund
+  - annual charges taken by the fund house
+  - how much does the fund cost me per year
+  - TER, total expense ratio
+  - what percentage do they deduct every year
+  - management fee and running costs
+  - commission or cut kept by the company
+  - saal ka kharcha kitna hai
+  - har saal kitna charge katega
+exit_load:
+  - exit load, the charge for redeeming early
+  - penalty for withdrawing money early
+  - fee if I sell my units before a certain time
+  - is anything deducted when I take my money out
+  - what do I lose if I leave after a few months
+  - how long must I stay to avoid a charge on withdrawal
+  - early withdrawal fine
+  - jaldi paisa nikalne par kitna katega
+  - bechne par charge lagega kya
+min_sip:
+  - minimum SIP amount
+  - smallest monthly instalment
+  - how little can I invest every month
+  - least amount for a regular monthly investment
+  - start with a small amount each month
+  - lowest monthly contribution
+  - har mahine kam se kam kitna dalna hoga
+  - SIP kitne se shuru hoti hai
+min_lump_sum:
+  - minimum lump sum investment
+  - smallest one-time amount
+  - least I can put in at once
+  - lowest single payment to begin
+  - minimum first purchase in one go
+  - invest once, from how many rupees
+  - ek baar mein kam se kam kitna dalna hoga
+  - ek saath paisa lagana, minimum kitna
+riskometer:
+  - riskometer level
+  - how risky is this fund
+  - official risk rating or category
+  - how dangerous or volatile is it
+  - is it labelled safe, moderate or high risk
+  - risk label given to the scheme
+  - kitna risk hai
+  - isme khatra kitna hai
+benchmark:
+  - benchmark index
+  - which index is it compared with
+  - what does the fund measure itself against
+  - reference index it tracks or follows
+  - yardstick used to judge the fund
+  - Nifty or BSE index used for comparison
+  - kis index se tulna hoti hai
+  - kaunsa index follow karta hai
+lock_in:
+  - lock-in period
+  - is my money locked for a fixed time
+  - can I withdraw whenever I want
+  - how many years is the money stuck
+  - am I free to leave at any time
+  - compulsory holding period
+  - paisa kitne saal ke liye band rahega
+  - kabhi bhi nikal sakte hain kya
+nav:
+  - NAV, net asset value
+  - price of one unit today
+  - what does a single unit cost
+  - current unit value
+  - aaj ka NAV kya hai
+  - ek unit ka daam
+aum:
+  - fund size, assets under management
+  - AUM in crore
+  - how big is the fund
+  - total money managed by the scheme
+  - fund mein kitna paisa hai
+fund_manager:
+  - fund manager name
+  - who runs the scheme
+  - person in charge of the investments
+  - who decides what the fund buys
+  - fund kaun chalata hai
+holdings:
+  - top holdings in the portfolio
+  - which companies does the fund own
+  - stocks the fund has invested in
+  - where is the money invested
+  - kin companies mein paisa laga hai
+category:
+  - fund category
+  - what type of fund is it
+  - equity, debt or commodity scheme
+  - kis tarah ka fund hai
+objective:
+  - investment objective
+  - what is the scheme trying to achieve
+  - aim of the fund
+  - what kind of companies does it focus on
+  - fund ka uddeshya kya hai
+min_additional:
+  - minimum additional investment
+  - least I can add later to an existing holding
+  - smallest top-up amount
+  - baad mein aur kitna daal sakte hain
+tax:
+  - tax when I redeem
+  - how are gains taxed
+  - short term and long term capital gains tax
+  - how much goes to the government on my profit
+  - bechne par tax kitna lagta hai
+stamp_duty:
+  - stamp duty on purchase
+  - government duty charged when buying units
+  - stamp duty kitni lagti hai
+registrar:
+  - registrar and transfer agent
+  - RTA of the fund
+  - which company keeps the investor records

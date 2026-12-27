@@ -1,0 +1,56 @@
+name: Refresh Groww data
+
+on:
+  schedule:
+    # 10:00 AM in India, every day. GitHub uses UTC and may start late when it is busy.
+    - cron: "30 4 * * *"
+  workflow_dispatch: # Adds a "Run workflow" button.
+
+permissions:
+  contents: read
+
+concurrency:
+  group: refresh-data
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - run: pip install uv
+      - run: uv sync --locked --no-dev
+      # Yesterday's data, so that large changes are reported, and the embedding model.
+      - uses: actions/cache@v6
+        with:
+          path: data
+          key: groww-data-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: groww-data-
+      # Fails, and saves nothing, if any page is missing or cannot be trusted.
+      - name: Collect the data
+        shell: bash # Makes a failure count even though the output is piped.
+        run: uv run --no-dev python -m mf_faq.ingest 2>&1 | tee ingest.log
+      - name: Show what was collected
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo '### Log'
+            echo '```'
+            grep -E '^(WARNING|ERROR)|updated' ingest.log || echo 'Ingestion did not run.'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Show the NAVs
+        shell: bash
+        run: |
+          {
+            echo '### NAV'
+            echo '| Scheme | NAV | Date |'
+            echo '|---|---|---|'
+            jq -r '.chunks[] | select(.field == "nav") | "| \(.scheme_id) | \(.value) | \(.as_of) |"' data/chunks.json
+          } >> "$GITHUB_STEP_SUMMARY"
