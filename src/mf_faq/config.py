@@ -25,6 +25,8 @@ class Settings(BaseSettings):
     index_path: Path = Path("data/index.sqlite")
     model_dir: Path = Path("data/models")
     stale_after_days: int = Field(default=7, gt=0)
+    # A GitHub repository whose daily workflow collects the data. If set, the app loads it.
+    data_repo: str | None = Field(default=None, pattern=r"^[\w.-]+/[\w.-]+$")
     rate_limit_per_minute: int = Field(default=30, gt=0)
 
 

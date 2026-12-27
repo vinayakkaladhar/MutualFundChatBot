@@ -42,7 +42,7 @@ def run(corpus_dir: Path, index_path: Path, fetcher: Fetcher, embedder: Embedder
     registry = load_registry(corpus_dir / "sources.yaml")
     phrases = load_phrases(corpus_dir)
     index_path.parent.mkdir(parents=True, exist_ok=True)
-    with _only_one_job(index_path):
+    with only_one_job(index_path):
         items, warnings = _collect(registry, fetcher)
         _check_complete(registry, items)
         warnings += _changes(index_path, items)
@@ -74,7 +74,7 @@ def run(corpus_dir: Path, index_path: Path, fetcher: Fetcher, embedder: Embedder
 
 
 @contextmanager
-def _only_one_job(index_path: Path) -> Iterator[None]:
+def only_one_job(index_path: Path) -> Iterator[None]:
     with open(index_path.with_name(f"{index_path.name}.lock"), "w") as lock:
         try:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)

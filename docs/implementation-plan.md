@@ -13,7 +13,8 @@ This plan turns [architecture.md](architecture.md) into ordered work. "Arch" ref
 | 4 | Retrieval and language model | 3 | Full question answering |
 | 5 | Web interface | 3 | Usable page |
 | 6 | Evaluation and hardening | 4, 5 | Evidence that the rules hold |
-| 7 | Release | 6 | Deployed app and README |
+| 7 | Release | 6, 8 | Deployed app and README |
+| 8 | Daily data scheduler | 2, 4 | Fresh Groww data every day, through GitHub Actions |
 
 ```mermaid
 flowchart LR
@@ -25,9 +26,12 @@ flowchart LR
     P4 --> P6[6 Evaluation]
     P5 --> P6
     P6 --> P7[7 Release]
+    P2 --> P8[8 Daily scheduler]
+    P4 --> P8
+    P8 --> P7
 ```
 
-Phases 0 and 1 can run together, as can phases 4 and 5. **The first demo is possible after phase 3**, through the API.
+Phases 0 and 1 can run together, as can phases 4 and 5. Phase 8 was added later, so it keeps its number although it comes before release. **The first demo is possible after phase 3**, through the API.
 
 ## Phase 0: Settle sources
 
@@ -53,7 +57,7 @@ Phases 0 and 1 can run together, as can phases 4 and 5. **The first demo is poss
 
 **Goal:** a skeleton that every later phase can build on. (Arch 3, 10)
 
-**Status:** built on 27 December 2026. Clean copies install, start and pass all checks on Python 3.11 and 3.14. The CI workflow has not run on GitHub yet because nothing has been committed or pushed.
+**Status:** built on 27 December 2026. Clean copies install, start and pass all checks on Python 3.11 and 3.14. The CI workflow also passes on GitHub, on both versions.
 
 - [x] **1.1** Initialise git and add `.gitignore`, covering `.env`, the generated index and virtual environments.
 - [x] **1.2** Create `pyproject.toml` for Python 3.11+ with FastAPI, Pydantic, the Groq SDK, pytest and a linter.
@@ -312,7 +316,7 @@ Tests that call the model cost money, so run them before release and after promp
 
 - [ ] **7.0** Before any public or commercial launch, resolve the Groww terms-of-use risk in `sources.md`.
 - [ ] **7.1** Build the container with the BGE model files included, and supply `GROQ_API_KEY` through the environment.
-- [ ] **7.2** Schedule the daily ingestion job on the shared volume.
+- [ ] **7.2** Set `MF_FAQ_DATA_REPO` in the deployed app, with access to GitHub, so that each run of the phase 8 scheduler updates its data.
 - [ ] **7.3** Send alerts for failed ingestion and sources older than 7 days.
 - [ ] **7.4** Write the README: setup, chosen AMC and schemes, architecture summary, known limitations and disclaimer.
 - [ ] **7.5** Document how to add a source, and roll back the index or app.
@@ -324,12 +328,71 @@ Tests that call the model cost money, so run them before release and after promp
 - Someone who did not build the app can set it up using only the README.
 - One scheduled refresh has completed successfully in the deployed environment.
 
+## Phase 8: Daily data scheduler
+
+**Goal:** collect the latest Groww data every day, without anyone running a command. (Arch 4.4, 8)
+
+**Status:** the workflow was built on 27 December 2026 in [refresh-data.yml](../.github/workflows/refresh-data.yml). A run started by hand on GitHub succeeded, and the app loaded its data by itself. Still open: the first run started by the schedule (8.8) and a check of the failure alert (8.9).
+
+| Choice | Decision | Why |
+|---|---|---|
+| Where it runs | GitHub Actions | Runs even when no one's computer is on |
+| When | Every day at 10:00 AM India time (`30 4 * * *`, because GitHub uses UTC) | Funds publish NAV in the evening, so a morning run has the previous working day's NAV. GitHub may start it late |
+| What it runs | `python -m mf_faq.ingest`, the same command used by hand | One ingestion job to test and maintain |
+| Where the data goes | An artifact named `groww-data`, kept for 30 days | Needs no write access to the repository and adds nothing to its history |
+| Secrets | None | Ingestion does not use Groq |
+
+**Each run does the whole ingestion job**
+
+1. Restore the previous run's data and the BGE model from the cache.
+2. Fetch the five Groww pages, one at a time.
+3. Extract all 17 facts for each scheme, and run the go-live checks from Arch 4.4.
+4. Compare the facts with the previous run and warn about large changes.
+5. Build the SQLite index, the embeddings in ChromaDB and `chunks.json`.
+6. List each NAV and its date in the run's summary.
+7. Save the new data. If any earlier step fails, nothing is saved and the last good artifact stays available.
+
+**Work**
+
+- [x] **8.1** Add the workflow with a daily schedule and a **Run workflow** button.
+- [x] **8.2** Run the entire ingestion job, not only the NAV update.
+- [x] **8.3** Give it read-only access to the repository, and allow only one run at a time.
+- [x] **8.4** Keep the previous data between runs, so that large changes are flagged.
+- [x] **8.5** Show warnings and NAVs in the run's summary.
+- [x] **8.6** Save the index, ChromaDB and chunks together as one artifact.
+- [x] **8.7** Document in the README how to copy the data into a running app.
+- [ ] **8.8** Confirm that the schedule itself starts a run and that the NAV date moves forward on a working day.
+- [ ] **8.9** Confirm that a failed run alerts the project owner. *GitHub emails about failed runs, depending on the account's notification settings.*
+- [x] **8.10** Load each day's data into the app automatically. *With `MF_FAQ_DATA_REPO` set, the app checks GitHub when it starts and every hour (`download.py`). It needs the GitHub CLI, signed in. It is off by default, and off on the project owner's computer, where nothing should run daily. Turn it on where the app is hosted.*
+- [x] **8.11** Accept data only from this workflow on `main`, never by artifact name alone. *In a public repository, a stranger's pull request can create an artifact with the same name.*
+- [x] **8.12** Check downloaded data as at startup, and keep the current data if anything is wrong.
+
+**Tests**
+
+- A run started by hand completes and saves all three parts of the data.
+- The app starts from the downloaded data and answers an NAV question with its date.
+- When ingestion fails, the run fails and saves no artifact.
+- Newer data reaches a running app without a restart; older, damaged or untrusted data never does.
+- If GitHub cannot be reached, the app keeps answering from the data it has.
+- A weekend or holiday run succeeds, even if the NAV has not changed.
+
+**Exit criteria**
+
+- Scheduled runs succeed on five working days in a row, each with the latest NAV that Groww shows.
+- The app uses the new data each day without manual steps.
+
+**Limits**
+
+- GitHub pauses schedules in public repositories after 60 days without repository activity. Someone must turn the workflow back on in the Actions tab.
+- While the repository is public, anyone signed in to GitHub can download the data. This is part of the Groww terms risk in 7.0.
+
 ## Risks to watch
 
 | Risk | Affects | Response |
 |---|---|---|
 | Groww objects to, or blocks, use of its content | Phase 2 onward | Get permission before public launch, or switch to HDFC's factsheet PDF |
 | Groww changes its page data | Phase 2 onward | Go-live checks keep the last good index and raise an alert |
+| Groww blocks requests from GitHub's servers | Phase 8 | The run fails and the last good data stays in use. Run ingestion on another computer; do not bypass the block |
 | HDFC factsheet link cannot be checked by script | Phases 3, 7 | Check it by hand; do not bypass the block |
 | Advice questions are worded indirectly | Phases 3, 4 | Two layers of detection, with failures added to the test set |
 | `fastembed` or `onnxruntime` lags behind new Python versions | Phase 4 onward | Stay on Python 3.14 or earlier until builds are available |
@@ -342,5 +405,6 @@ Tests that call the model cost money, so run them before release and after promp
 - [ ] Advice questions are refused politely with an educational link.
 - [ ] Performance questions return only the official factsheet link.
 - [ ] Personal data matching the listed patterns is rejected and never logged.
+- [ ] The data is refreshed every day without manual steps.
 - [ ] The page shows the welcome message, three examples and disclaimer.
 - [ ] The README covers every item listed in the brief.

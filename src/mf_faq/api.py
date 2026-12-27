@@ -2,6 +2,7 @@
 
 import logging
 import os
+import threading
 import time
 import uuid
 from collections.abc import AsyncIterator
@@ -20,6 +21,7 @@ from mf_faq import respond
 from mf_faq.assistant import Reply, reply
 from mf_faq.chunks import chunks_path, load_chunks
 from mf_faq.config import get_settings
+from mf_faq.download import keep_updated
 from mf_faq.embed import BgeEmbedder
 from mf_faq.generate import GroqModel
 from mf_faq.ingest.errors import SourceError
@@ -72,6 +74,7 @@ class Health(BaseModel):
 async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     logging.basicConfig(format="%(levelname)s %(name)s %(message)s")
     log.setLevel(logging.INFO)
+    logging.getLogger("mf_faq.download").setLevel(logging.INFO)
     # The server's own access log would record anything typed into a URL.
     logging.getLogger("uvicorn.access").disabled = True
     # At debug level the Groq SDK logs whole requests, including the question.
@@ -94,7 +97,20 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     app.state.llm = GroqModel(settings) if os.environ.get("GROQ_API_KEY") else None
     log.info("language model: %s", settings.groq_model if app.state.llm else "off, no GROQ_API_KEY")
     app.state.limiter = RateLimiter(settings.rate_limit_per_minute)
+    stop = threading.Event()
+    updates = None
+    if settings.data_repo:
+        updates = threading.Thread(
+            target=keep_updated,
+            args=(settings.data_repo, settings.index_path, registry, embedder, stop),
+            name="data-updates",
+            daemon=True,
+        )
+        updates.start()
     yield
+    stop.set()
+    if updates:
+        updates.join(timeout=5)
     vectors.close()
 
 

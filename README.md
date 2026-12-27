@@ -44,18 +44,19 @@ NAV changes every working day and is only as recent as the last run. Every NAV a
 
 Each run lists the NAVs in its summary and saves its data for 30 days as an artifact named `groww-data`. While this repository is public, anyone signed in to GitHub can download it; see the [Groww terms risk](docs/sources.md#groww-terms-of-use-risk).
 
-A run does not change a copy of the app running elsewhere. To use the latest data on your computer, with the [GitHub CLI](https://cli.github.com):
+**To load that data into the app automatically,** install the [GitHub CLI](https://cli.github.com), sign in once with `gh auth login`, and add this to `.env`:
 
 ```sh
-new=$(mktemp -d)
-gh run download --name groww-data --dir "$new" &&
-  mkdir -p data/chroma &&
-  cp -R "$new/chroma/." data/chroma/ &&
-  mv "$new/index.sqlite" data/index.sqlite &&
-  mv "$new/chunks.json" data/chunks.json
+MF_FAQ_DATA_REPO=vinayakkaladhar/MutualFundChatBot
 ```
 
-A running app picks it up without a restart. The app also needs the embedding model, which the ingestion command above downloads the first time.
+The app then checks GitHub when it starts and every hour while it runs. It uses newer data without a restart, after the same checks as at startup. If anything is wrong, it logs a warning and keeps the data it has. It only accepts data from this workflow on the `main` branch, because anyone's pull request to a public repository could create an artifact with the same name.
+
+To load it once by hand, or to set up a new computer without contacting Groww:
+
+```sh
+uv run --env-file .env python -m mf_faq.download
+```
 
 Data comes only from the five Groww pages. The SEBI and HDFC entries are links shown to users; nothing is collected from them. The HDFC link stays out of the index until someone opens it in a browser and sets its `checked_on` date.
 
