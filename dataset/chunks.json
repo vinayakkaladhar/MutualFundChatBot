@@ -1,0 +1,855 @@
+{
+  "built_at": "2026-12-27T09:53:13.116799+00:00",
+  "chunks": [
+    {
+      "id": "hdfc-mid-cap/expense_ratio",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "expense_ratio",
+      "text": "The expense ratio of HDFC Mid Cap Fund (Direct, Growth) is 0.73%, as of 24 December 2026.",
+      "value": "0.73%",
+      "as_of": "2026-12-24",
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/exit_load",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "exit_load",
+      "text": "The exit load of HDFC Mid Cap Fund (Direct, Growth) is 1% if redeemed within 1 year.",
+      "value": "Exit load of 1% if redeemed within 1 year",
+      "as_of": null,
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/min_sip",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "min_sip",
+      "text": "The minimum SIP investment for HDFC Mid Cap Fund (Direct, Growth) is ₹100.",
+      "value": "100",
+      "as_of": null,
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/min_lump_sum",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "min_lump_sum",
+      "text": "The minimum lump sum investment for HDFC Mid Cap Fund (Direct, Growth) is ₹100.",
+      "value": "100",
+      "as_of": null,
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/riskometer",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "riskometer",
+      "text": "The riskometer classification of HDFC Mid Cap Fund (Direct, Growth) is Very High.",
+      "value": "Very High",
+      "as_of": null,
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/benchmark",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "benchmark",
+      "text": "The benchmark of HDFC Mid Cap Fund (Direct, Growth) is NIFTY Midcap 150 Total Return Index.",
+      "value": "NIFTY Midcap 150 Total Return Index",
+      "as_of": null,
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/lock_in",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "lock_in",
+      "text": "The source does not state a lock-in period for HDFC Mid Cap Fund (Direct, Growth).",
+      "value": null,
+      "as_of": null,
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/nav",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "nav",
+      "text": "The NAV of HDFC Mid Cap Fund (Direct, Growth) is ₹230.813 per unit, as of 24 December 2026.",
+      "value": "₹230.813",
+      "as_of": "2026-12-24",
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/aum",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "aum",
+      "text": "The fund size (AUM) of HDFC Mid Cap Fund (Direct, Growth) is ₹1,09,847.79 crore.",
+      "value": "₹1,09,847.79 crore",
+      "as_of": null,
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/fund_manager",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "fund_manager",
+      "text": "The source lists these fund managers for HDFC Mid Cap Fund (Direct, Growth): Chirag Setalvad (since January 2013), Bhagyesh Kagalkar (since August 2026), Gopal Agrawal (since September 2026).",
+      "value": "Chirag Setalvad (since January 2013), Bhagyesh Kagalkar (since August 2026), Gopal Agrawal (since September 2026)",
+      "as_of": null,
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/holdings",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "holdings",
+      "text": "The largest holdings of HDFC Mid Cap Fund (Direct, Growth), leaving out cash, as of 30 November 2026: The Federal Bank Ltd (4.39%), AU Small Finance Bank Ltd (3.76%), Max Financial Services Ltd (3.40%), Glenmark Pharmaceuticals Ltd (3.39%), Indian Bank (3.22%), Balkrishna Industries Ltd (3.16%), Coforge Ltd (2.99%), Ipca Laboratories Ltd (2.90%), Marico Ltd (2.66%), Fortis Healthcare Ltd (2.42%).",
+      "value": "The Federal Bank Ltd (4.39%), AU Small Finance Bank Ltd (3.76%), Max Financial Services Ltd (3.40%), Glenmark Pharmaceuticals Ltd (3.39%), Indian Bank (3.22%), Balkrishna Industries Ltd (3.16%), Coforge Ltd (2.99%), Ipca Laboratories Ltd (2.90%), Marico Ltd (2.66%), Fortis Healthcare Ltd (2.42%)",
+      "as_of": "2026-11-30",
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/category",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "category",
+      "text": "The category of HDFC Mid Cap Fund (Direct, Growth) is Equity, Mid Cap.",
+      "value": "Equity, Mid Cap",
+      "as_of": null,
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/objective",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "objective",
+      "text": "The source gives the investment objective of HDFC Mid Cap Fund (Direct, Growth) as: \"The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies\".",
+      "value": "The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies",
+      "as_of": null,
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/min_additional",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "min_additional",
+      "text": "The minimum additional investment for HDFC Mid Cap Fund (Direct, Growth) is ₹100.",
+      "value": "₹100",
+      "as_of": null,
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/tax",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "tax",
+      "text": "The source gives this tax rule for HDFC Mid Cap Fund (Direct, Growth): if you redeem within one year, returns are taxed at 20%; if you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
+      "value": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
+      "as_of": null,
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/stamp_duty",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "stamp_duty",
+      "text": "The stamp duty on investing in HDFC Mid Cap Fund (Direct, Growth) is 0.005% (from July 1st, 2020).",
+      "value": "0.005% (from July 1st, 2020)",
+      "as_of": null,
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-mid-cap/registrar",
+      "scheme_id": "hdfc-mid-cap",
+      "field": "registrar",
+      "text": "The registrar and transfer agent of HDFC Mid Cap Fund (Direct, Growth) is CAMS.",
+      "value": "CAMS",
+      "as_of": null,
+      "source_id": "groww-hdfc-mid-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/expense_ratio",
+      "scheme_id": "hdfc-small-cap",
+      "field": "expense_ratio",
+      "text": "The expense ratio of HDFC Small Cap Fund (Direct, Growth) is 0.78%, as of 24 December 2026.",
+      "value": "0.78%",
+      "as_of": "2026-12-24",
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/exit_load",
+      "scheme_id": "hdfc-small-cap",
+      "field": "exit_load",
+      "text": "The exit load of HDFC Small Cap Fund (Direct, Growth) is 1% if redeemed within 1 year.",
+      "value": "Exit load of 1% if redeemed within 1 year",
+      "as_of": null,
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/min_sip",
+      "scheme_id": "hdfc-small-cap",
+      "field": "min_sip",
+      "text": "The minimum SIP investment for HDFC Small Cap Fund (Direct, Growth) is ₹100.",
+      "value": "100",
+      "as_of": null,
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/min_lump_sum",
+      "scheme_id": "hdfc-small-cap",
+      "field": "min_lump_sum",
+      "text": "The minimum lump sum investment for HDFC Small Cap Fund (Direct, Growth) is ₹100.",
+      "value": "100",
+      "as_of": null,
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/riskometer",
+      "scheme_id": "hdfc-small-cap",
+      "field": "riskometer",
+      "text": "The riskometer classification of HDFC Small Cap Fund (Direct, Growth) is Very High.",
+      "value": "Very High",
+      "as_of": null,
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/benchmark",
+      "scheme_id": "hdfc-small-cap",
+      "field": "benchmark",
+      "text": "The benchmark of HDFC Small Cap Fund (Direct, Growth) is BSE 250 SmallCap Total Return Index.",
+      "value": "BSE 250 SmallCap Total Return Index",
+      "as_of": null,
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/lock_in",
+      "scheme_id": "hdfc-small-cap",
+      "field": "lock_in",
+      "text": "The source does not state a lock-in period for HDFC Small Cap Fund (Direct, Growth).",
+      "value": null,
+      "as_of": null,
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/nav",
+      "scheme_id": "hdfc-small-cap",
+      "field": "nav",
+      "text": "The NAV of HDFC Small Cap Fund (Direct, Growth) is ₹155.076 per unit, as of 24 December 2026.",
+      "value": "₹155.076",
+      "as_of": "2026-12-24",
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/aum",
+      "scheme_id": "hdfc-small-cap",
+      "field": "aum",
+      "text": "The fund size (AUM) of HDFC Small Cap Fund (Direct, Growth) is ₹40,825.89 crore.",
+      "value": "₹40,825.89 crore",
+      "as_of": null,
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/fund_manager",
+      "scheme_id": "hdfc-small-cap",
+      "field": "fund_manager",
+      "text": "The source lists these fund managers for HDFC Small Cap Fund (Direct, Growth): Chirag Setalvad (since June 2014), Gopal Agrawal (since September 2026), Harish Bihani (since December 2026), Bhagyesh Kagalkar (since August 2026).",
+      "value": "Chirag Setalvad (since June 2014), Gopal Agrawal (since September 2026), Harish Bihani (since December 2026), Bhagyesh Kagalkar (since August 2026)",
+      "as_of": null,
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/holdings",
+      "scheme_id": "hdfc-small-cap",
+      "field": "holdings",
+      "text": "The largest holdings of HDFC Small Cap Fund (Direct, Growth), leaving out cash, as of 30 November 2026: Firstsource Solutions Ltd (4.00%), Aster DM Healthcare Ltd (3.70%), Gabriel India Ltd (3.41%), Bank Of Baroda (3.25%), eClerx Services Ltd (2.42%), PVR Ltd (2.32%), Indian Bank (2.28%), Pearl Global Industries Ltd (2.28%), Krishna Institute Of Medical Sciences Ltd (2.13%), Eris Lifesciences Ltd (2.07%).",
+      "value": "Firstsource Solutions Ltd (4.00%), Aster DM Healthcare Ltd (3.70%), Gabriel India Ltd (3.41%), Bank Of Baroda (3.25%), eClerx Services Ltd (2.42%), PVR Ltd (2.32%), Indian Bank (2.28%), Pearl Global Industries Ltd (2.28%), Krishna Institute Of Medical Sciences Ltd (2.13%), Eris Lifesciences Ltd (2.07%)",
+      "as_of": "2026-11-30",
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/category",
+      "scheme_id": "hdfc-small-cap",
+      "field": "category",
+      "text": "The category of HDFC Small Cap Fund (Direct, Growth) is Equity, Small Cap.",
+      "value": "Equity, Small Cap",
+      "as_of": null,
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/objective",
+      "scheme_id": "hdfc-small-cap",
+      "field": "objective",
+      "text": "The source gives the investment objective of HDFC Small Cap Fund (Direct, Growth) as: \"The scheme seeks to provide long-term capital appreciation /income by investing predominantly in Small-Cap companies\".",
+      "value": "The scheme seeks to provide long-term capital appreciation /income by investing predominantly in Small-Cap companies",
+      "as_of": null,
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/min_additional",
+      "scheme_id": "hdfc-small-cap",
+      "field": "min_additional",
+      "text": "The minimum additional investment for HDFC Small Cap Fund (Direct, Growth) is ₹100.",
+      "value": "₹100",
+      "as_of": null,
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/tax",
+      "scheme_id": "hdfc-small-cap",
+      "field": "tax",
+      "text": "The source gives this tax rule for HDFC Small Cap Fund (Direct, Growth): if you redeem within one year, returns are taxed at 20%; if you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
+      "value": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
+      "as_of": null,
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/stamp_duty",
+      "scheme_id": "hdfc-small-cap",
+      "field": "stamp_duty",
+      "text": "The stamp duty on investing in HDFC Small Cap Fund (Direct, Growth) is 0.005% (from July 1st, 2020).",
+      "value": "0.005% (from July 1st, 2020)",
+      "as_of": null,
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-small-cap/registrar",
+      "scheme_id": "hdfc-small-cap",
+      "field": "registrar",
+      "text": "The registrar and transfer agent of HDFC Small Cap Fund (Direct, Growth) is CAMS.",
+      "value": "CAMS",
+      "as_of": null,
+      "source_id": "groww-hdfc-small-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/expense_ratio",
+      "scheme_id": "hdfc-large-cap",
+      "field": "expense_ratio",
+      "text": "The expense ratio of HDFC Large Cap Fund (Direct, Growth) is 1.00%, as of 24 December 2026.",
+      "value": "1.00%",
+      "as_of": "2026-12-24",
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/exit_load",
+      "scheme_id": "hdfc-large-cap",
+      "field": "exit_load",
+      "text": "The exit load of HDFC Large Cap Fund (Direct, Growth) is 1% if redeemed within 1 year.",
+      "value": "Exit load of 1% if redeemed within 1 year",
+      "as_of": null,
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/min_sip",
+      "scheme_id": "hdfc-large-cap",
+      "field": "min_sip",
+      "text": "The minimum SIP investment for HDFC Large Cap Fund (Direct, Growth) is ₹100.",
+      "value": "100",
+      "as_of": null,
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/min_lump_sum",
+      "scheme_id": "hdfc-large-cap",
+      "field": "min_lump_sum",
+      "text": "The minimum lump sum investment for HDFC Large Cap Fund (Direct, Growth) is ₹100.",
+      "value": "100",
+      "as_of": null,
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/riskometer",
+      "scheme_id": "hdfc-large-cap",
+      "field": "riskometer",
+      "text": "The riskometer classification of HDFC Large Cap Fund (Direct, Growth) is Very High.",
+      "value": "Very High",
+      "as_of": null,
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/benchmark",
+      "scheme_id": "hdfc-large-cap",
+      "field": "benchmark",
+      "text": "The benchmark of HDFC Large Cap Fund (Direct, Growth) is NIFTY 100 Total Return Index.",
+      "value": "NIFTY 100 Total Return Index",
+      "as_of": null,
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/lock_in",
+      "scheme_id": "hdfc-large-cap",
+      "field": "lock_in",
+      "text": "The source does not state a lock-in period for HDFC Large Cap Fund (Direct, Growth).",
+      "value": null,
+      "as_of": null,
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/nav",
+      "scheme_id": "hdfc-large-cap",
+      "field": "nav",
+      "text": "The NAV of HDFC Large Cap Fund (Direct, Growth) is ₹1,272.418 per unit, as of 24 December 2026.",
+      "value": "₹1,272.418",
+      "as_of": "2026-12-24",
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/aum",
+      "scheme_id": "hdfc-large-cap",
+      "field": "aum",
+      "text": "The fund size (AUM) of HDFC Large Cap Fund (Direct, Growth) is ₹41,863.23 crore.",
+      "value": "₹41,863.23 crore",
+      "as_of": null,
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/fund_manager",
+      "scheme_id": "hdfc-large-cap",
+      "field": "fund_manager",
+      "text": "The source lists these fund managers for HDFC Large Cap Fund (Direct, Growth): Rahul Baijal (since July 2022), Bhagyesh Kagalkar (since August 2026), Gopal Agrawal (since September 2026).",
+      "value": "Rahul Baijal (since July 2022), Bhagyesh Kagalkar (since August 2026), Gopal Agrawal (since September 2026)",
+      "as_of": null,
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/holdings",
+      "scheme_id": "hdfc-large-cap",
+      "field": "holdings",
+      "text": "The largest holdings of HDFC Large Cap Fund (Direct, Growth), leaving out cash, as of 30 November 2026: ICICI Bank Ltd (10.36%), HDFC Bank Ltd (8.09%), Bharti Airtel Ltd (7.04%), Kotak Mahindra Bank Ltd (6.64%), Titan Company Ltd (4.64%), Torrent Pharmaceuticals Ltd (3.93%), Axis Bank Ltd (3.56%), Reliance Industries Ltd (3.32%), Bajaj Finserv Ltd (2.96%), Zomato Ltd (2.76%).",
+      "value": "ICICI Bank Ltd (10.36%), HDFC Bank Ltd (8.09%), Bharti Airtel Ltd (7.04%), Kotak Mahindra Bank Ltd (6.64%), Titan Company Ltd (4.64%), Torrent Pharmaceuticals Ltd (3.93%), Axis Bank Ltd (3.56%), Reliance Industries Ltd (3.32%), Bajaj Finserv Ltd (2.96%), Zomato Ltd (2.76%)",
+      "as_of": "2026-11-30",
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/category",
+      "scheme_id": "hdfc-large-cap",
+      "field": "category",
+      "text": "The category of HDFC Large Cap Fund (Direct, Growth) is Equity, Large Cap.",
+      "value": "Equity, Large Cap",
+      "as_of": null,
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/objective",
+      "scheme_id": "hdfc-large-cap",
+      "field": "objective",
+      "text": "The source gives the investment objective of HDFC Large Cap Fund (Direct, Growth) as: \"The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies\".",
+      "value": "The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies",
+      "as_of": null,
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/min_additional",
+      "scheme_id": "hdfc-large-cap",
+      "field": "min_additional",
+      "text": "The minimum additional investment for HDFC Large Cap Fund (Direct, Growth) is ₹100.",
+      "value": "₹100",
+      "as_of": null,
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/tax",
+      "scheme_id": "hdfc-large-cap",
+      "field": "tax",
+      "text": "The source gives this tax rule for HDFC Large Cap Fund (Direct, Growth): if you redeem within one year, returns are taxed at 20%; if you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
+      "value": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
+      "as_of": null,
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/stamp_duty",
+      "scheme_id": "hdfc-large-cap",
+      "field": "stamp_duty",
+      "text": "The stamp duty on investing in HDFC Large Cap Fund (Direct, Growth) is 0.005% (from July 1st, 2020).",
+      "value": "0.005% (from July 1st, 2020)",
+      "as_of": null,
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-large-cap/registrar",
+      "scheme_id": "hdfc-large-cap",
+      "field": "registrar",
+      "text": "The registrar and transfer agent of HDFC Large Cap Fund (Direct, Growth) is CAMS.",
+      "value": "CAMS",
+      "as_of": null,
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/expense_ratio",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "expense_ratio",
+      "text": "The expense ratio of HDFC Silver ETF FoF (Direct, Growth) is 0.22%, as of 24 December 2026.",
+      "value": "0.22%",
+      "as_of": "2026-12-24",
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/exit_load",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "exit_load",
+      "text": "The exit load of HDFC Silver ETF FoF (Direct, Growth) is 1%, if redeemed within 15 days.",
+      "value": "Exit load of 1%, if redeemed within 15 days",
+      "as_of": null,
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/min_sip",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "min_sip",
+      "text": "The minimum SIP investment for HDFC Silver ETF FoF (Direct, Growth) is ₹100.",
+      "value": "100",
+      "as_of": null,
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/min_lump_sum",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "min_lump_sum",
+      "text": "The minimum lump sum investment for HDFC Silver ETF FoF (Direct, Growth) is ₹100.",
+      "value": "100",
+      "as_of": null,
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/riskometer",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "riskometer",
+      "text": "The riskometer classification of HDFC Silver ETF FoF (Direct, Growth) is Very High.",
+      "value": "Very High",
+      "as_of": null,
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/benchmark",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "benchmark",
+      "text": "The benchmark of HDFC Silver ETF FoF (Direct, Growth) is Domestic Price of Silver.",
+      "value": "Domestic Price of Silver",
+      "as_of": null,
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/lock_in",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "lock_in",
+      "text": "The source does not state a lock-in period for HDFC Silver ETF FoF (Direct, Growth).",
+      "value": null,
+      "as_of": null,
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/nav",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "nav",
+      "text": "The NAV of HDFC Silver ETF FoF (Direct, Growth) is ₹24.3847 per unit, as of 24 December 2026.",
+      "value": "₹24.3847",
+      "as_of": "2026-12-24",
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/aum",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "aum",
+      "text": "The fund size (AUM) of HDFC Silver ETF FoF (Direct, Growth) is ₹3,222.10 crore.",
+      "value": "₹3,222.10 crore",
+      "as_of": null,
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/fund_manager",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "fund_manager",
+      "text": "The source lists these fund managers for HDFC Silver ETF FoF (Direct, Growth): Arun Agarwal (since February 2023), Nandita Menezes (since March 2025).",
+      "value": "Arun Agarwal (since February 2023), Nandita Menezes (since March 2025)",
+      "as_of": null,
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/holdings",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "holdings",
+      "text": "The largest holdings of HDFC Silver ETF FoF (Direct, Growth), leaving out cash, as of 30 November 2026: HDFC Silver ETF Regular - Growth (100.20%).",
+      "value": "HDFC Silver ETF Regular - Growth (100.20%)",
+      "as_of": "2026-11-30",
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/category",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "category",
+      "text": "The category of HDFC Silver ETF FoF (Direct, Growth) is Commodities, Silver.",
+      "value": "Commodities, Silver",
+      "as_of": null,
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/objective",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "objective",
+      "text": "The source gives the investment objective of HDFC Silver ETF FoF (Direct, Growth) as: \"The scheme is seek to capital appreciation by investing in units of HDFC Silver ETF (HSETF)\".",
+      "value": "The scheme is seek to capital appreciation by investing in units of HDFC Silver ETF (HSETF)",
+      "as_of": null,
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/min_additional",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "min_additional",
+      "text": "The minimum additional investment for HDFC Silver ETF FoF (Direct, Growth) is ₹100.",
+      "value": "₹100",
+      "as_of": null,
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/tax",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "tax",
+      "text": "The source gives this tax rule for HDFC Silver ETF FoF (Direct, Growth): if you redeem within two years, returns are taxed as per your Income Tax slab; if you redeem after two years, returns are taxed at 12.5%.",
+      "value": "If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%.",
+      "as_of": null,
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/stamp_duty",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "stamp_duty",
+      "text": "The stamp duty on investing in HDFC Silver ETF FoF (Direct, Growth) is 0.005% (from July 1st, 2020).",
+      "value": "0.005% (from July 1st, 2020)",
+      "as_of": null,
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-silver-fof/registrar",
+      "scheme_id": "hdfc-silver-fof",
+      "field": "registrar",
+      "text": "The registrar and transfer agent of HDFC Silver ETF FoF (Direct, Growth) is CAMS.",
+      "value": "CAMS",
+      "as_of": null,
+      "source_id": "groww-hdfc-silver-fof",
+      "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/expense_ratio",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "expense_ratio",
+      "text": "The expense ratio of HDFC Multi Cap Fund (Direct, Growth) is 0.94%, as of 24 December 2026.",
+      "value": "0.94%",
+      "as_of": "2026-12-24",
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/exit_load",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "exit_load",
+      "text": "The exit load of HDFC Multi Cap Fund (Direct, Growth) is 1% if redeemed within 1 year.",
+      "value": "Exit load of 1% if redeemed within 1 year",
+      "as_of": null,
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/min_sip",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "min_sip",
+      "text": "The minimum SIP investment for HDFC Multi Cap Fund (Direct, Growth) is ₹100.",
+      "value": "100",
+      "as_of": null,
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/min_lump_sum",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "min_lump_sum",
+      "text": "The minimum lump sum investment for HDFC Multi Cap Fund (Direct, Growth) is ₹100.",
+      "value": "100",
+      "as_of": null,
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/riskometer",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "riskometer",
+      "text": "The riskometer classification of HDFC Multi Cap Fund (Direct, Growth) is Very High.",
+      "value": "Very High",
+      "as_of": null,
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/benchmark",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "benchmark",
+      "text": "The benchmark of HDFC Multi Cap Fund (Direct, Growth) is Nifty 500 Multicap 50:25:25 Total Return Index.",
+      "value": "Nifty 500 Multicap 50:25:25 Total Return Index",
+      "as_of": null,
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/lock_in",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "lock_in",
+      "text": "The source does not state a lock-in period for HDFC Multi Cap Fund (Direct, Growth).",
+      "value": null,
+      "as_of": null,
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/nav",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "nav",
+      "text": "The NAV of HDFC Multi Cap Fund (Direct, Growth) is ₹20.086 per unit, as of 24 December 2026.",
+      "value": "₹20.086",
+      "as_of": "2026-12-24",
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/aum",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "aum",
+      "text": "The fund size (AUM) of HDFC Multi Cap Fund (Direct, Growth) is ₹21,151.56 crore.",
+      "value": "₹21,151.56 crore",
+      "as_of": null,
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/fund_manager",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "fund_manager",
+      "text": "The source lists these fund managers for HDFC Multi Cap Fund (Direct, Growth): Amar Kalkundrikar (since September 2025), Gopal Agrawal (since September 2026), Bhagyesh Kagalkar (since August 2026).",
+      "value": "Amar Kalkundrikar (since September 2025), Gopal Agrawal (since September 2026), Bhagyesh Kagalkar (since August 2026)",
+      "as_of": null,
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/holdings",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "holdings",
+      "text": "The largest holdings of HDFC Multi Cap Fund (Direct, Growth), leaving out cash, as of 30 November 2026: HDFC Bank Ltd (4.46%), ICICI Bank Ltd (4.30%), Bharti Airtel Ltd (2.54%), Zomato Ltd (2.35%), Axis Bank Ltd (2.22%), Kotak Mahindra Bank Ltd (2.17%), State Bank of India (2.09%), Britannia Industries Ltd (1.96%), Reliance Industries Ltd (1.93%), NTPC Ltd (1.74%).",
+      "value": "HDFC Bank Ltd (4.46%), ICICI Bank Ltd (4.30%), Bharti Airtel Ltd (2.54%), Zomato Ltd (2.35%), Axis Bank Ltd (2.22%), Kotak Mahindra Bank Ltd (2.17%), State Bank of India (2.09%), Britannia Industries Ltd (1.96%), Reliance Industries Ltd (1.93%), NTPC Ltd (1.74%)",
+      "as_of": "2026-11-30",
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/category",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "category",
+      "text": "The category of HDFC Multi Cap Fund (Direct, Growth) is Equity, Multi Cap.",
+      "value": "Equity, Multi Cap",
+      "as_of": null,
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/objective",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "objective",
+      "text": "The source gives the investment objective of HDFC Multi Cap Fund (Direct, Growth) as: \"The scheme seeks to generate long term capital appreciation by investing in equity and equity related securities of large cap, mid cap and small cap companies\".",
+      "value": "The scheme seeks to generate long term capital appreciation by investing in equity and equity related securities of large cap, mid cap and small cap companies",
+      "as_of": null,
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/min_additional",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "min_additional",
+      "text": "The minimum additional investment for HDFC Multi Cap Fund (Direct, Growth) is ₹100.",
+      "value": "₹100",
+      "as_of": null,
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/tax",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "tax",
+      "text": "The source gives this tax rule for HDFC Multi Cap Fund (Direct, Growth): if you redeem within one year, returns are taxed at 20%; if you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
+      "value": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
+      "as_of": null,
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/stamp_duty",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "stamp_duty",
+      "text": "The stamp duty on investing in HDFC Multi Cap Fund (Direct, Growth) is 0.005% (from July 1st, 2020).",
+      "value": "0.005% (from July 1st, 2020)",
+      "as_of": null,
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    },
+    {
+      "id": "hdfc-multi-cap/registrar",
+      "scheme_id": "hdfc-multi-cap",
+      "field": "registrar",
+      "text": "The registrar and transfer agent of HDFC Multi Cap Fund (Direct, Growth) is CAMS.",
+      "value": "CAMS",
+      "as_of": null,
+      "source_id": "groww-hdfc-multi-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
+    }
+  ]
+}
