@@ -54,3 +54,13 @@ jobs:
             echo '|---|---|---|'
             jq -r '.chunks[] | select(.field == "nav") | "| \(.scheme_id) | \(.value) | \(.as_of) |"' data/chunks.json
           } >> "$GITHUB_STEP_SUMMARY"
+      # The README explains how to copy this into a running app.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: groww-data
+          path: |
+            data/index.sqlite
+            data/chunks.json
+            data/chroma
+          if-no-files-found: error
+          retention-days: 30

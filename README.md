@@ -42,7 +42,20 @@ NAV changes every working day and is only as recent as the last run. Every NAV a
 
 `.github/workflows/refresh-data.yml` collects the data every day at 10:00 AM India time, once this repository is on GitHub with the file on its default branch. To run it at any other time, open the Actions tab, choose **Refresh Groww data** and select **Run workflow**. If a page is missing or looks wrong, the run fails and saves nothing.
 
-Each run checks that the pages can still be read, and lists the NAVs in its summary. It does not publish the data or change a copy of the app running elsewhere: this repository is public, and [Groww's terms restrict copying](docs/sources.md#groww-terms-of-use-risk). To refresh your own copy, run the command above.
+Each run lists the NAVs in its summary and saves its data for 30 days as an artifact named `groww-data`. While this repository is public, anyone signed in to GitHub can download it; see the [Groww terms risk](docs/sources.md#groww-terms-of-use-risk).
+
+A run does not change a copy of the app running elsewhere. To use the latest data on your computer, with the [GitHub CLI](https://cli.github.com):
+
+```sh
+new=$(mktemp -d)
+gh run download --name groww-data --dir "$new" &&
+  mkdir -p data/chroma &&
+  cp -R "$new/chroma/." data/chroma/ &&
+  mv "$new/index.sqlite" data/index.sqlite &&
+  mv "$new/chunks.json" data/chunks.json
+```
+
+A running app picks it up without a restart. The app also needs the embedding model, which the ingestion command above downloads the first time.
 
 Data comes only from the five Groww pages. The SEBI and HDFC entries are links shown to users; nothing is collected from them. The HDFC link stays out of the index until someone opens it in a browser and sets its `checked_on` date.
 
