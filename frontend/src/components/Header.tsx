@@ -11,7 +11,7 @@ export function Header({ onReset }: { onReset: () => void }) {
           <div>
             <h1 className="font-headline text-title-lg leading-tight">Mutual Fund ChatBot</h1>
             <p className="hidden text-label-md font-medium text-on-surface-variant sm:block">
-              Facts about 5 HDFC Mutual Fund schemes, from Groww
+              Facts about 10 HDFC Mutual Fund schemes, from Groww
             </p>
           </div>
         </div>

@@ -23,14 +23,14 @@ def query(path, sql):
 def test_index_holds_every_fact_with_its_own_source(index):
     rows = query(index, "SELECT scheme_id, field, source_id FROM facts")
 
-    assert len(rows) == 5 * len(FIELDS)
+    assert len(rows) == 10 * len(FIELDS)
     assert all(source_id == f"groww-{scheme_id}" for scheme_id, _, source_id in rows)
 
 
-def test_three_funds_with_misleading_risk_are_very_high(index):
+def test_funds_with_misleading_risk_are_very_high(index):
     rows = query(index, "SELECT value FROM facts WHERE field = 'riskometer'")
 
-    assert rows == [("Very High",)] * 5
+    assert rows == [("Very High",)] * 10
 
 
 def test_no_performance_data_from_scheme_pages(index):
@@ -132,7 +132,7 @@ def test_unreadable_previous_index_is_replaced(index):
     warnings = run(CORPUS, index, fake_fetcher(), FakeEmbedder())
 
     assert any("could not be read" in w for w in warnings)
-    assert len(query(index, "SELECT * FROM facts")) == 5 * len(FIELDS)
+    assert len(query(index, "SELECT * FROM facts")) == 10 * len(FIELDS)
 
 
 def test_only_one_job_runs_at_a_time(index):

@@ -18,6 +18,16 @@ EXPECTED = {
         "Domestic Price of Silver",
     ),
     "hdfc-multi-cap": ("0.94%", YEAR, "Nifty 500 Multicap 50:25:25 Total Return Index"),
+    "hdfc-flexi-cap": ("0.74%", YEAR, "NIFTY 500 Total Return Index"),
+    "hdfc-large-mid-cap": ("0.89%", YEAR, "NIFTY Large Midcap 250 Total Return Index"),
+    "hdfc-focused": ("0.82%", YEAR, "NIFTY 500 Total Return Index"),
+    "hdfc-value": ("1.08%", YEAR, "NIFTY 500 Total Return Index"),
+    "hdfc-balanced-advantage": (
+        "0.77%",
+        "Exit Load for units in excess of 15% of the investment,1% will be charged for "
+        "redemption within 1 year",
+        "NIFTY 50 Hybrid Composite Debt 50:50 Index",
+    ),
 }
 EQUITY_TAX = (
     "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, "
@@ -59,6 +69,41 @@ EXTRAS = {
         "Amar Kalkundrikar (since September 2025)",
         "HDFC Bank Ltd (4.46%)",
         "Equity, Multi Cap",
+    ),
+    "hdfc-flexi-cap": (
+        "₹2,425.275",
+        "₹1,24,983.04 crore",
+        "Amit Ganatra (since February 2026)",
+        "ICICI Bank Ltd (9.64%)",
+        "Equity, Flexi Cap",
+    ),
+    "hdfc-large-mid-cap": (
+        "₹373.464",
+        "₹31,005.54 crore",
+        "Gopal Agrawal (since July 2020)",
+        "ICICI Bank Ltd (4.19%)",
+        "Equity, Large & MidCap",
+    ),
+    "hdfc-focused": (
+        "₹288.529",
+        "₹30,230.02 crore",
+        "Amit Ganatra (since February 2026)",
+        "ICICI Bank Ltd (10.10%)",
+        "Equity, Focused",
+    ),
+    "hdfc-value": (
+        "₹921.264",
+        "₹9,031.20 crore",
+        "Gopal Agrawal (since September 2026)",
+        "ICICI Bank Ltd (7.00%)",
+        "Equity, Value Oriented",
+    ),
+    "hdfc-balanced-advantage": (
+        "₹583.142",
+        "₹1,10,118.08 crore",
+        "Anil Bamboli (since July 2022)",
+        "ICICI Bank Ltd (5.97%)",
+        "Hybrid, Dynamic Asset Allocation",
     ),
 }
 MID_CAP = REGISTRY.scheme("hdfc-mid-cap")
@@ -130,7 +175,7 @@ def test_saved_pages_give_the_expected_extra_facts(scheme):
     assert (facts["tax"].value == EQUITY_TAX) == (scheme.id != "hdfc-silver-fof")
     assert facts["stamp_duty"].value == "0.005% (from July 1st, 2020)"
     assert facts["registrar"].value == "CAMS"
-    assert facts["objective"].value.startswith("The scheme")
+    assert facts["objective"].value.lower().startswith("the scheme")
 
 
 def test_missing_extra_facts_are_not_stated_and_do_not_stop_ingestion():

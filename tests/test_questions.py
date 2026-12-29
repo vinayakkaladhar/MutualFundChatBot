@@ -81,7 +81,7 @@ def test_every_scheme_and_fact(client, scheme, field):
     ratio, exit_load, benchmark = EXPECTED[scheme.id]
     value = {
         "expense_ratio": f"is {ratio}, as of 24 December 2026.",
-        "exit_load": f"is {exit_load.removeprefix('Exit load of ')}.",
+        "exit_load": f"{exit_load.removeprefix('Exit load of ')}.",
         "min_sip": "minimum SIP investment",
         "min_lump_sum": "minimum lump sum investment",
         "riskometer": "is Very High.",
@@ -110,7 +110,7 @@ def test_every_scheme_and_extra_fact(client, scheme, field):
         "fund_manager": manager,
         "holdings": f"as of 30 November 2026: {holding}",
         "category": f"is {category}.",
-        "objective": 'as: "The scheme',
+        "objective": 'as: "The ',
         "min_additional": "additional investment",
         "tax": "tax rule",
         "stamp_duty": "is 0.005% (from July 1st, 2020).",

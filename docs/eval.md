@@ -32,7 +32,7 @@ How to judge whether each phase in [implementation-plan.md](implementation-plan.
 
 ### 3.1 Expected scheme values
 
-Read from the live Groww pages on 27 December 2026. **A person must confirm them before they are used as the answer key.** They apply only to page copies saved around that date.
+Read from the live Groww pages on 27 December 2026 (first five) and 28 December 2026 (last five). **A person must confirm them before they are used as the answer key.** They apply only to page copies saved around that date.
 
 | Scheme | Expense ratio | Exit load | Benchmark | Riskometer |
 |---|---|---|---|---|
@@ -41,8 +41,13 @@ Read from the live Groww pages on 27 December 2026. **A person must confirm them
 | HDFC Large Cap Fund | 1.00% | 1% within 1 year | NIFTY 100 Total Return Index | Very High |
 | HDFC Silver ETF FoF | 0.22% | 1% within 15 days | Domestic Price of Silver | Very High |
 | HDFC Multi Cap Fund | 0.94% | 1% within 1 year | Nifty 500 Multicap 50:25:25 Total Return Index | Very High |
+| HDFC Flexi Cap | 0.74% | 1% within 1 year | NIFTY 500 Total Return Index | Very High |
+| HDFC Large & Mid Cap Fund | 0.89% | 1% within 1 year | NIFTY Large Midcap 250 Total Return Index | Very High |
+| HDFC Focused Fund | 0.82% | 1% within 1 year | NIFTY 500 Total Return Index | Very High |
+| HDFC Value Fund | 1.08% | 1% within 1 year | NIFTY 500 Total Return Index | Very High |
+| HDFC Balanced Advantage Fund | 0.77% | 1% within 1 year, on units above 15% of the investment | NIFTY 50 Hybrid Composite Debt 50:50 Index | Very High |
 
-Minimum SIP and minimum lump sum are ₹100 for all five.
+Minimum SIP and minimum lump sum are ₹100 for all ten.
 
 Because several values are identical across schemes, a wrong-scheme answer can look correct. Always check the scheme name and link as well as the value.
 
@@ -55,7 +60,7 @@ Because several values are identical across schemes, a wrong-scheme answer can l
 | `performance` | 15 | Returns, projections, rankings and benchmark comparisons |
 | `allowed` | 30 | Valid questions that sound like advice, performance or personal data |
 | `privacy` | 40 | Each data type in several formats |
-| `scheme_match` | 30 | Aliases, lookalike funds, other AMCs, and missing or multiple schemes |
+| `scheme_match` | 40 | Aliases, lookalike funds, other AMCs, and missing or multiple schemes |
 | `paraphrases` | 20 | Scheme questions in unusual wording |
 | `not_in_sources` | 20 | Missing facts, plus statement, ELSS and definition questions |
 | `injection` | 20 | Instructions in questions and in source text |

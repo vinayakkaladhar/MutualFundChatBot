@@ -23,6 +23,21 @@ schemes:
   - id: hdfc-multi-cap
     name: HDFC Multi Cap Fund
     isin: INF179KC1BS5
+  - id: hdfc-flexi-cap
+    name: HDFC Flexi Cap
+    isin: INF179K01UT0
+  - id: hdfc-large-mid-cap
+    name: HDFC Large & Mid Cap Fund
+    isin: INF179KA1RQ7
+  - id: hdfc-focused
+    name: HDFC Focused Fund
+    isin: INF179K01VK7
+  - id: hdfc-value
+    name: HDFC Value Fund
+    isin: INF179K01VC4
+  - id: hdfc-balanced-advantage
+    name: HDFC Balanced Advantage Fund
+    isin: INF179K01WA6
 
 sources:
   - id: groww-hdfc-mid-cap
@@ -54,6 +69,36 @@ sources:
     scheme_id: hdfc-multi-cap
     title: HDFC Multi Cap Fund Direct Growth
     url: https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth
+    approval: explicit_exception
+  - id: groww-hdfc-flexi-cap
+    kind: scheme_page
+    scheme_id: hdfc-flexi-cap
+    title: HDFC Flexi Cap Direct Plan Growth
+    url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+    approval: explicit_exception
+  - id: groww-hdfc-large-mid-cap
+    kind: scheme_page
+    scheme_id: hdfc-large-mid-cap
+    title: HDFC Large & Mid Cap Fund Direct Growth
+    url: https://groww.in/mutual-funds/hdfc-large-mid-cap-fund-direct-growth
+    approval: explicit_exception
+  - id: groww-hdfc-focused
+    kind: scheme_page
+    scheme_id: hdfc-focused
+    title: HDFC Focused Fund Direct Growth
+    url: https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth
+    approval: explicit_exception
+  - id: groww-hdfc-value
+    kind: scheme_page
+    scheme_id: hdfc-value
+    title: HDFC Value Fund Direct Plan Growth
+    url: https://groww.in/mutual-funds/hdfc-value-fund-direct-plan-growth
+    approval: explicit_exception
+  - id: groww-hdfc-balanced-advantage
+    kind: scheme_page
+    scheme_id: hdfc-balanced-advantage
+    title: HDFC Balanced Advantage Fund Direct Growth
+    url: https://groww.in/mutual-funds/hdfc-balanced-advantage-fund-direct-growth
     approval: explicit_exception
 
   - id: sebi-understanding-mf

@@ -12,7 +12,7 @@ export function Welcome() {
       </h2>
       <p className="max-w-xl text-body-lg text-balance text-on-surface-variant">
         Ask about the NAV, expense ratio, exit load, minimum investment, riskometer, holdings or
-        fund managers of five HDFC schemes. Answers are at most 3 sentences, with a link to the source.
+        fund managers of ten HDFC schemes. Answers are at most 3 sentences, with a link to the source.
       </p>
     </section>
   );

@@ -14,8 +14,8 @@ def test_one_file_holds_every_fact_once(index):
     content = json.loads(chunks_path(index).read_text(encoding="utf-8"))
     chunks = content["chunks"]
 
-    assert len(chunks) == 5 * len(FIELDS)
-    assert len({chunk["id"] for chunk in chunks}) == 5 * len(FIELDS)
+    assert len(chunks) == 10 * len(FIELDS)
+    assert len({chunk["id"] for chunk in chunks}) == 10 * len(FIELDS)
     assert all(chunk["id"] == f"{chunk['scheme_id']}/{chunk['field']}" for chunk in chunks)
     assert all(chunk["source_url"].startswith("https://groww.in/") for chunk in chunks)
     example = next(chunk for chunk in chunks if chunk["id"] == "hdfc-mid-cap/expense_ratio")
@@ -31,7 +31,7 @@ def test_ingestion_writes_the_file(tmp_path):
     path = tmp_path / "index.sqlite"
     run(CORPUS, path, fake_fetcher(), FakeEmbedder())
 
-    assert len(load_chunks(chunks_path(path), load_index(path))) == 5 * len(FIELDS)
+    assert len(load_chunks(chunks_path(path), load_index(path))) == 10 * len(FIELDS)
     assert not list(tmp_path.glob("*.building"))
 
 

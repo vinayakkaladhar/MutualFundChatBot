@@ -108,7 +108,7 @@ def test_required_elements(page):
     expect(page.get_by_role("heading", name="Welcome")).to_be_visible()
     for scheme in REGISTRY.schemes:
         name = scheme.name.removeprefix("HDFC ").removesuffix(" Fund")
-        expect(navs(page).filter(has_text=name)).to_be_visible()
+        expect(navs(page).filter(has_text=re.compile(rf"^{re.escape(name)}₹"))).to_be_visible()
     expect(page.get_by_text("This page needs JavaScript")).to_have_count(0)
     expect(page.get_by_text("Do not enter PAN, Aadhaar")).to_be_visible()
     expect(page.get_by_text("may be sent to Groq")).to_be_visible()
@@ -123,6 +123,11 @@ def test_navs_are_the_stored_ones(page):
         "Large Cap₹1,272.418",
         "Silver ETF FoF₹24.3847",
         "Multi Cap₹20.086",
+        "Flexi Cap₹2,425.275",
+        "Large & Mid Cap₹373.464",
+        "Focused₹288.529",
+        "Value₹921.264",
+        "Balanced Advantage₹583.142",
     ]
 
     navs(page).nth(1).click()

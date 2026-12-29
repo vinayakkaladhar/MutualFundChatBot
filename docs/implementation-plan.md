@@ -39,7 +39,7 @@ Phases 0 and 1 can run together, as can phases 4 and 5. Phase 8 was added later,
 
 **Status:** decisions settled on 27 December 2026 and recorded in [sources.md](sources.md). Item 0.3 stays open until someone checks the HDFC link in a browser.
 
-- [x] **0.1** Decide whether the five Groww pages may be cited. *Yes, as approved exceptions.*
+- [x] **0.1** Decide whether the five Groww pages may be cited. *Yes, as approved exceptions. Five more pages were added on 28 December 2026; see [sources.md](sources.md#decisions).*
 - [x] **0.2** Review Groww's terms of use for automated fetching. *They restrict this use; risk accepted, to be resolved before public launch.*
 - [ ] **0.3** Find the official HDFC factsheet URL and confirm it in a browser. *URL found; browser check pending. Blocks performance responses in phase 3.*
 - [x] **0.4** Choose the source for statement and capital gains steps: an HDFC page, or CAMS/MFCentral if approved. *Not covered; no HDFC data is collected.*
@@ -150,7 +150,7 @@ Phases 0 and 1 can run together, as can phases 4 and 5. Phase 8 was added later,
 
 **Chunking, embedding and vector storage**
 
-The data in [scheme-data.md](scheme-data.md) is 85 short facts: 17 for each of five schemes. It is already split as finely as it needs to be, so the strategy is **one fact, one chunk**, with each chunk embedded by a free BGE model and stored in ChromaDB. Both run locally.
+The data in [scheme-data.md](scheme-data.md) is 170 short facts: 17 for each of ten schemes. It is already split as finely as it needs to be, so the strategy is **one fact, one chunk**, with each chunk embedded by a free BGE model and stored in ChromaDB. Both run locally.
 
 | Choice | Decision | Why |
 |---|---|---|
@@ -161,12 +161,12 @@ The data in [scheme-data.md](scheme-data.md) is 85 short facts: 17 for each of f
 | Blank facts | Keep "The source does not state a lock-in period" as a chunk | Stops the assistant from guessing |
 | Embedding model | `BAAI/bge-small-en-v1.5` (384 dimensions, MIT licence) | Free, needs no API key, and works on this data. Larger BGE models did little to fix the search; changing what is embedded did |
 | Library | `fastembed`, which runs the model through ONNX | Avoids installing PyTorch |
-| What is embedded | Each chunk about seven times: its own sentence without the scheme's name, and the 3 to 9 everyday phrases for its fact in `corpus/search_phrases.yaml` | The 85 sentences are nearly the same apart from the fact's name, so one embedding each could not tell them apart |
+| What is embedded | Each chunk about seven times: its own sentence without the scheme's name, and the 3 to 9 everyday phrases for its fact in `corpus/search_phrases.yaml` | The sentences are nearly the same apart from the fact's name, so one embedding each could not tell them apart |
 | Vector storage | ChromaDB in `data/chroma/`, with cosine similarity: 600 embeddings, each linked to its chunk | Holds each text, scheme, field and embedding, and can grow if longer pages are added |
 | Language model | `openai/gpt-oss-120b` on Groq | Reads the chunks that were found, decides what is being asked and drafts the answer. It never does the searching |
 | Refreshes | Each build gets its own ChromaDB folder, named after its build time; the last two are kept | A running app never reads a half-built database, and the app refuses one that does not match the index |
 | Facts and dates | The existing SQLite `facts` table | Direct look-ups need exact values, not similarity |
-| Readable copy | One file, `data/chunks.json`, holding all 85 chunks without their embeddings | Every chunk can be read in one place. The model is given chunks from this file, and the app refuses to start if it differs from the index |
+| Readable copy | One file, `data/chunks.json`, holding all 170 chunks without their embeddings | Every chunk can be read in one place. The model is given chunks from this file, and the app refuses to start if it differs from the index |
 
 Example chunk, `hdfc-mid-cap/expense_ratio`:
 
@@ -174,7 +174,7 @@ Example chunk, `hdfc-mid-cap/expense_ratio`:
 
 **Retrieval strategy** (updated 27 December 2026)
 
-1. **Filter by scheme.** Many chunks differ only by scheme: all five have the same minimums and riskometer. Searching all 85 could easily return the right fact for the wrong scheme, so only the 17 chunks of the scheme named in the question are searched.
+1. **Filter by scheme.** Many chunks differ only by scheme: all ten have the same minimums and riskometer. Searching all 170 could easily return the right fact for the wrong scheme, so only the 17 chunks of the scheme named in the question are searched.
 2. **Embed the question without the scheme's name,** which is already known and would only blur the comparison.
 3. **Compare it with every embedding of those chunks.** A chunk's score is that of its closest match. "Penalty for leaving early" then finds the exit load without using that term.
 4. **Keep the best ten chunks.** If even the best scores below 0.5, the question is unrelated and Groq is not called.
@@ -347,7 +347,7 @@ Tests that call the model cost money, so run them before release and after promp
 **Each run does the whole ingestion job**
 
 1. Restore the previous run's data and the BGE model from the cache.
-2. Fetch the five Groww pages, one at a time.
+2. Fetch the ten Groww pages, one at a time.
 3. Extract all 17 facts for each scheme, and run the go-live checks from Arch 4.4.
 4. Compare the facts with the previous run and warn about large changes.
 5. Build the SQLite index, the embeddings in ChromaDB and `chunks.json`.
@@ -405,7 +405,7 @@ Tests that call the model cost money, so run them before release and after promp
 
 ## Definition of done
 
-- [ ] Scheme facts are accurate for all five schemes.
+- [ ] Scheme facts are accurate for all ten schemes.
 - [ ] Every factual answer has at most three sentences, one valid link and a date footer.
 - [ ] Advice questions are refused politely with an educational link.
 - [ ] Performance questions return only the official factsheet link.

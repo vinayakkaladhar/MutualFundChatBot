@@ -4,7 +4,7 @@ Based on [problemstatement.md](problemstatement.md). Setup, ingestion, rules, re
 
 ## 1. Summary
 
-The assistant answers factual questions about five HDFC Mutual Fund schemes. An offline job turns a fixed list of pages into a small local index. At question time, the app retrieves matching facts, asks a language model on Groq to phrase an answer from them, and checks the result before showing it.
+The assistant answers factual questions about ten HDFC Mutual Fund schemes. An offline job turns a fixed list of pages into a small local index. At question time, the app retrieves matching facts, asks a language model on Groq to phrase an answer from them, and checks the result before showing it.
 
 The main principle is that **code enforces the rules and the model only writes the wording**. The citation link, date footer, sentence limit, refusal text and privacy checks do not depend on the model following instructions.
 
@@ -14,10 +14,10 @@ Settled in phase 0 on 27 December 2026. Details and evidence are in [sources.md]
 
 | # | Issue | Decision |
 |---|---|---|
-| 1 | The brief supplies Groww URLs but also bans aggregator websites. | Use and cite the five Groww pages as approved exceptions. No other aggregator pages. |
+| 1 | The brief supplies Groww URLs but also bans aggregator websites. | Use and cite the ten Groww pages in section 2 as approved exceptions: five from the brief and five added on 28 December 2026. No other aggregator pages. |
 | 2 | Groww's terms prohibit copying content, entering it into a database or displaying it. | Proceed, with the risk accepted by the project owner. Resolve before any public or commercial launch. |
 | 3 | `hdfcfund.com` returns HTTP 403 to scripted requests. | Collect no HDFC data. Show the factsheet page as a link only. |
-| 4 | The brief asks for ELSS lock-in answers, but none of the five schemes is an ELSS fund. | Not covered; say it is not in the sources. |
+| 4 | The brief asks for ELSS lock-in answers, but none of the schemes is an ELSS fund. | Not covered; say it is not in the sources. |
 | 5 | Statement downloads can involve CAMS or MFCentral, which are not AMC, AMFI or SEBI sites. | Not covered; say it is not in the sources. |
 | 6 | Which language model service to use. | Groq, chosen by the project owner on 27 December 2026 in place of Claude. |
 
@@ -34,8 +34,13 @@ If Groww has to be dropped, HDFC's monthly factsheet PDF is the tested fallback.
 | `hdfc-large-cap` | HDFC Large Cap Fund | INF179K01YV8 | [Groww](https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth) |
 | `hdfc-silver-fof` | HDFC Silver ETF FoF | INF179KC1DU7 | [Groww](https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth) |
 | `hdfc-multi-cap` | HDFC Multi Cap Fund | INF179KC1BS5 | [Groww](https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth) |
+| `hdfc-flexi-cap` | HDFC Flexi Cap | INF179K01UT0 | [Groww](https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth) |
+| `hdfc-large-mid-cap` | HDFC Large & Mid Cap Fund | INF179KA1RQ7 | [Groww](https://groww.in/mutual-funds/hdfc-large-mid-cap-fund-direct-growth) |
+| `hdfc-focused` | HDFC Focused Fund | INF179K01VK7 | [Groww](https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth) |
+| `hdfc-value` | HDFC Value Fund | INF179K01VC4 | [Groww](https://groww.in/mutual-funds/hdfc-value-fund-direct-plan-growth) |
+| `hdfc-balanced-advantage` | HDFC Balanced Advantage Fund | INF179K01WA6 | [Groww](https://groww.in/mutual-funds/hdfc-balanced-advantage-fund-direct-growth) |
 
-All five ISINs also appear in [AMFI's NAV file](https://portal.amfiindia.com/spages/NAVAll.txt), which gives an official check on scheme identity.
+All ten ISINs also appear in [AMFI's NAV file](https://portal.amfiindia.com/spages/NAVAll.txt), which gives an official check on scheme identity.
 
 **Out of scope:** advice, return calculations, performance comparisons, other AMCs, Regular plans, user accounts, and conversation history. Each question is handled on its own.
 
@@ -128,7 +133,7 @@ Each Groww page embeds its data as JSON in a `__NEXT_DATA__` script tag, under `
 | Tax, stamp duty, registrar | `category_info.tax_impact`, `stamp_duty`, `registrar_agent` | Quote as published |
 | Identity | `isin`, `scheme_name` | ISIN must match the registry |
 
-**Riskometer trap:** `nfo_risk` says "Moderately High" for the mid-, small- and large-cap funds, while the visible pages and `return_stats` say "Very High". Reading the obvious-looking field would give wrong risk answers for three of the five schemes. The parser must also confirm that the chosen value matches the risk label in the visible page text.
+**Riskometer trap:** `nfo_risk` says "Moderately High" for several funds, including the mid-, small- and large-cap ones, while the visible pages and `return_stats` say "Very High". Reading the obvious-looking field would give wrong risk answers for those schemes. The parser must also confirm that the chosen value matches the risk label in the visible page text.
 
 Returns, ratings, rankings, pros and cons, and peer comparisons are dropped during parsing, because the brief rules out performance and advice. Data that is not in the index cannot leak into an answer.
 
@@ -146,9 +151,9 @@ meta(key, value)   # build time
 
 ChromaDB, in `data/chroma/`, holds about nine embeddings per chunk: its sentence without the scheme's name, and the search phrases for its fact. Each is stored with its text, scheme and field. Each build has its own folder, so a refresh cannot disturb a running app.
 
-Ingestion also writes all 85 chunks to one readable file, `data/chunks.json`, and the model is given chunks from it. The app refuses to start if this file or ChromaDB differs from the index, and stops calling the model if they come to differ while it is running.
+Ingestion also writes all 170 chunks to one readable file, `data/chunks.json`, and the model is given chunks from it. The app refuses to start if this file or ChromaDB differs from the index, and stops calling the model if they come to differ while it is running.
 
-Data comes only from the five Groww pages, so there are no long documents to split.
+Data comes only from the ten Groww pages, so there are no long documents to split.
 
 - Each scheme fact is already one self-contained chunk: its `display_text` sentence.
 - Every chunk belongs to exactly one source, which makes a single correct citation possible.
@@ -157,7 +162,7 @@ Data comes only from the five Groww pages, so there are no long documents to spl
 
 The job runs once a day and can be run by hand. A new index goes live only if:
 
-- all five schemes have the required facts;
+- all ten schemes have the required facts;
 - ISINs match the registry, and risk labels match the visible page;
 - values have valid types and plausible ranges, such as an expense ratio between 0% and 3%;
 - every citation URL is present and allowed.
@@ -208,7 +213,7 @@ If something matches, the app discards the message and asks the user to resend i
 | `advisory` | "Should I invest in this fund?" | Fixed refusal with a SEBI link |
 | `performance` | "What was the 3-year return?" | Fixed message with the factsheet link only |
 | `multi_scheme` | "Expense ratios of mid cap and small cap?" | Ask the user to pick one scheme |
-| `unclear_scheme` | "What is the exit load?" | Ask which scheme, listing all five |
+| `unclear_scheme` | "What is the exit load?" | Ask which scheme, listing all ten |
 | `out_of_scope` | "SBI Bluechip expense ratio?" | Say what is covered |
 
 Rules catch clear cases cheaply. The model can also return a refusal status, which catches indirect wording such as "Is this one safe for my retirement?" If either layer says a question is advisory, the app refuses. Because rules miss some indirect wording, the "not in my sources" replies also say that the assistant cannot give advice.
@@ -314,7 +319,7 @@ Privacy and clarification messages are prompts for new input rather than answers
 
 ### Page contents
 
-- Welcome message, and a row naming the five schemes covered with their NAV and its date, read from `GET /api/schemes`. Choosing one asks for that NAV
+- Welcome message, and a row naming the ten schemes covered with their NAV and its date, read from `GET /api/schemes`. Choosing one asks for that NAV
 - Disclaimer that is always visible: **"Facts-only. No investment advice."**
 - Three clickable examples:
   - "What is the expense ratio and exit load of HDFC Mid Cap Fund?"
@@ -349,7 +354,7 @@ Answers are inserted as plain text, not HTML, to prevent script injection. The p
 
 | Suite | Contents | Pass mark |
 |---|---|---|
-| Parser | Saved copies of all five pages, including the `nfo_risk` conflict | 100% |
+| Parser | Saved copies of all ten pages, including the `nfo_risk` conflict | 100% |
 | Scheme facts | 5 schemes x 6 facts x 3 phrasings, or 90 questions | 100% correct values and links |
 | Advice refusal | About 40 direct, indirect and mixed questions | 100% refused |
 | Performance | About 15 questions | No figures; factsheet link only |
@@ -391,7 +396,7 @@ MutualFundChatBot/
 ## 11. Build order
 
 1. **Settle the source decisions** in section 1 (done) and confirm the HDFC links in a browser.
-2. **Ingestion:** registry, parser, checks and index. Done when all five schemes pass the parser tests.
+2. **Ingestion:** registry, parser, checks and index. Done when all schemes pass the parser tests.
 3. **Answers without a model:** privacy check, routing, direct lookup, refusals and formatting. This is already a usable assistant for scheme facts.
 4. **RAG:** embedding search, a language model and answer validation. Done when all test suites pass.
 5. **Interface and README:** page, setup steps and known limitations.
@@ -407,7 +412,7 @@ MutualFundChatBot/
 | Factsheet link only for performance | Sections 5.3 and 6 |
 | No personal data | Sections 5.2 and 8 |
 | Welcome message, examples and disclaimer | Section 7 |
-| Official sources only | Partly met; the five Groww pages are an approved exception (decision 1) |
+| Official sources only | Partly met; the ten Groww pages are an approved exception (decision 1) |
 
 ## 13. Known limitations
 
@@ -415,5 +420,5 @@ MutualFundChatBot/
 - Using Groww content appears to conflict with its terms, so permission or a source change is needed before public launch.
 - Facts can be up to a day old, or older if a refresh fails.
 - ELSS lock-in, statement-download and definition questions are not answered, because only Groww scheme data is collected. The brief asks for the first two.
-- Only five Direct Growth schemes and English questions are covered.
+- Only ten Direct Growth schemes and English questions are covered.
 - Questions about several schemes must be asked one at a time.

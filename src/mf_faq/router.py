@@ -170,7 +170,7 @@ _PROCEDURE = _any(
     r"\bhow (?:do i|can i|to) (?:stop|pause|change|update|open|link)\b",
 )
 _ALL_SCHEMES = _any(
-    r"\b(?:all|each|every)(?: of)?(?: (?:your|the|these|five|5|covered))* (?:funds?|schemes?)\b",
+    r"\b(?:all|each|every)(?: of)?(?: (?:your|the|these|ten|10|covered))* (?:funds?|schemes?)\b",
 )
 _OTHER_TIME = _any(
     r"\b(?:what|how much|which) (?:\w+ ){0,2}was\b|\bwas (?:the|its)\b",

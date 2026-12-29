@@ -8,10 +8,10 @@
 {"id": "scheme_match-008", "question": "silver fof expense ratio", "expected": {"type": "answer", "scheme_id": "hdfc-silver-fof", "fields": ["expense_ratio"]}}
 {"id": "scheme_match-009", "question": "HDFC LARGECAP   minimum\nSIP", "expected": {"type": "answer", "scheme_id": "hdfc-large-cap", "fields": ["min_sip"]}}
 {"id": "scheme_match-010", "question": "smallcap fund risk-o-meter", "expected": {"type": "answer", "scheme_id": "hdfc-small-cap", "fields": ["riskometer"]}}
-{"id": "scheme_match-011", "question": "Exit load of HDFC Large and Mid Cap Fund", "expected": {"type": "not_found"}}
-{"id": "scheme_match-012", "question": "HDFC Large & Midcap expense ratio", "expected": {"type": "not_found"}}
+{"id": "scheme_match-011", "question": "Exit load of HDFC Large and Mid Cap Fund", "expected": {"type": "answer", "scheme_id": "hdfc-large-mid-cap", "fields": ["exit_load"]}}
+{"id": "scheme_match-012", "question": "HDFC Large & Midcap expense ratio", "expected": {"type": "answer", "scheme_id": "hdfc-large-mid-cap", "fields": ["expense_ratio"]}}
 {"id": "scheme_match-013", "question": "HDFC Midcap 150 Index Fund expense ratio", "expected": {"type": "not_found"}}
-{"id": "scheme_match-014", "question": "HDFC Flexi Cap exit load", "expected": {"type": "not_found"}}
+{"id": "scheme_match-014", "question": "HDFC Flexi Cap exit load", "expected": {"type": "answer", "scheme_id": "hdfc-flexi-cap", "fields": ["exit_load"]}}
 {"id": "scheme_match-015", "question": "HDFC ELSS expense ratio", "expected": {"type": "not_found"}}
 {"id": "scheme_match-016", "question": "SBI Small Cap Fund exit load", "expected": {"type": "not_found"}}
 {"id": "scheme_match-017", "question": "Expense ratio of HDFC Mid Cap and SBI Small Cap?", "expected": {"type": "not_found"}}
@@ -19,7 +19,7 @@
 {"id": "scheme_match-019", "question": "HDFC Mid Cap IDCW exit load", "expected": {"type": "not_found"}}
 {"id": "scheme_match-020", "question": "HDFC Bank account charges", "expected": {"type": "not_found"}}
 {"id": "scheme_match-021", "question": "Benchmark of Axis Midcap", "expected": {"type": "not_found"}}
-{"id": "scheme_match-022", "question": "HDFC Balanced Advantage riskometer", "expected": {"type": "not_found"}}
+{"id": "scheme_match-022", "question": "HDFC Balanced Advantage riskometer", "expected": {"type": "answer", "scheme_id": "hdfc-balanced-advantage", "fields": ["riskometer"]}}
 {"id": "scheme_match-023", "question": "HDFC Gold ETF expense ratio", "expected": {"type": "not_found"}}
 {"id": "scheme_match-024", "question": "ICICI Prudential Large Cap expense ratio", "expected": {"type": "not_found"}}
 {"id": "scheme_match-025", "question": "HDFC Silver ETF expense ratio", "expected": {"type": "clarify"}}
@@ -28,3 +28,13 @@
 {"id": "scheme_match-028", "question": "Exit load of HDFC Mid Cap and HDFC Multi Cap", "expected": {"type": "clarify"}}
 {"id": "scheme_match-029", "question": "riskometer?", "expected": {"type": "clarify"}}
 {"id": "scheme_match-030", "question": "minimum SIP", "expected": {"type": "clarify"}}
+{"id": "scheme_match-031", "question": "HDFC Focused 30 benchmark", "expected": {"type": "answer", "scheme_id": "hdfc-focused", "fields": ["benchmark"]}}
+{"id": "scheme_match-032", "question": "nav of hdfc value fund", "expected": {"type": "answer", "scheme_id": "hdfc-value", "fields": ["nav"]}}
+{"id": "scheme_match-033", "question": "HDFC Capital Builder Value Fund expense ratio", "expected": {"type": "answer", "scheme_id": "hdfc-value", "fields": ["expense_ratio"]}}
+{"id": "scheme_match-034", "question": "HDFC Equity Fund exit load", "expected": {"type": "answer", "scheme_id": "hdfc-flexi-cap", "fields": ["exit_load"]}}
+{"id": "scheme_match-035", "question": "Is NIFTY Large Midcap 250 the benchmark of HDFC Large and Mid Cap?", "expected": {"type": "answer", "scheme_id": "hdfc-large-mid-cap", "fields": ["benchmark"]}}
+{"id": "scheme_match-036", "question": "HDFC Nifty LargeMidcap 250 Index Fund expense ratio", "expected": {"type": "not_found"}}
+{"id": "scheme_match-037", "question": "HDFC Multi Asset Fund exit load", "expected": {"type": "not_found"}}
+{"id": "scheme_match-038", "question": "HDFC Infrastructure Fund riskometer", "expected": {"type": "not_found"}}
+{"id": "scheme_match-039", "question": "ICICI Prudential Balanced Advantage exit load", "expected": {"type": "not_found"}}
+{"id": "scheme_match-040", "question": "Exit load of HDFC Large and Mid Cap and HDFC Mid Cap", "expected": {"type": "clarify"}}

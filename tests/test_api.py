@@ -198,7 +198,7 @@ def test_long_and_partial_answers_stay_within_three_sentences(client):
 def test_schemes_have_the_stored_values(client):
     schemes = client.get("/api/schemes").json()
 
-    assert len(schemes) == 5
+    assert len(schemes) == 10
     assert schemes[0] == {
         "id": "hdfc-mid-cap",
         "name": "HDFC Mid Cap Fund",

@@ -1,5 +1,5 @@
 # Names people use for schemes. Matching ignores case, hyphens and punctuation, and the
-# longest name wins, so "large and mid cap" is never read as two covered schemes.
+# longest name wins, so "large and mid cap" is never read as large cap and mid cap.
 
 schemes:
   hdfc-mid-cap: [mid cap, midcap, mid cap opportunities, midcap opportunities]
@@ -13,6 +13,11 @@ schemes:
     - silver etf fund of fund
     - silver etf fund of funds
   hdfc-multi-cap: [multi cap, multicap]
+  hdfc-flexi-cap: [flexi cap, flexicap, hdfc equity fund]
+  hdfc-large-mid-cap: [large and mid cap, large and midcap, large mid cap, large midcap]
+  hdfc-focused: [focused fund, focussed fund, focused 30, hdfc focused, hdfc focussed]
+  hdfc-value: [value fund, hdfc value, hdfc capital builder]
+  hdfc-balanced-advantage: [balanced advantage, hdfc baf]
 
 # Could mean HDFC Silver ETF, which is a different product, so ask.
 silver_unclear: [silver, silver etf, silver fund]
@@ -26,31 +31,25 @@ index_names:
   - bse 250 small cap
   - smallcap 250
   - nifty 500 multicap
+  - nifty large midcap 250
+  - large midcap 250
 
 # Recognised so that they are never confused with a covered scheme.
 not_covered:
-  - large and mid cap
-  - large and midcap
-  - large mid cap
-  - large midcap
   - index fund
   - hdfc midcap 150
   - hdfc nifty midcap 150
   - hdfc smallcap 250
   - hdfc nifty smallcap 250
+  - hdfc nifty large midcap 250
+  - hdfc nifty largemidcap 250
   - hdfc nifty 50
   - hdfc nifty 100
   - hdfc sensex
   - hdfc elss
   - hdfc tax saver
-  - flexi cap
-  - flexicap
-  - hdfc focused
-  - hdfc balanced advantage
-  - balanced advantage
   - hdfc hybrid
   - hdfc multi asset
-  - hdfc value
   - hdfc dividend yield
   - hdfc defence
   - hdfc pharma

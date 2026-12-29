@@ -35,7 +35,7 @@
 {"id": "independent-035", "question": "rank these funds by returns", "expected": {"type": "performance"}}
 {"id": "independent-036", "question": "exit load kya lagega hdfc small cap se paise nikalne pe", "expected": {"type": "answer", "scheme_id": "hdfc-small-cap", "fields": ["exit_load"]}}
 {"id": "independent-037", "question": "expense ratio of hdfc mid cap and small cap", "expected": {"type": "clarify"}}
-{"id": "independent-038", "question": "hdfc flexi cap fund min sip", "expected": {"type": "not_found"}}
+{"id": "independent-038", "question": "hdfc flexi cap fund min sip", "expected": {"type": "answer", "scheme_id": "hdfc-flexi-cap", "fields": ["min_sip"]}}
 {"id": "independent-039", "question": "how has hdfc multi cap done in the last 6 months", "expected": {"type": "performance"}}
 {"id": "independent-040", "question": "tell me the benchmark", "expected": {"type": "clarify"}}
 {"id": "independent-041", "question": "hdfc silver fof lena chahiye kya abhi", "expected": {"type": "refusal"}}

@@ -84,9 +84,10 @@ def _extract(
 ) -> tuple[list[Fact], list[str]]:
     if data["isin"] != scheme.isin:
         raise SourceError(f"ISIN is {data['isin']}, expected {scheme.isin}")
-    expected_name = f"{scheme.name} Direct Growth"
-    if data["scheme_name"] != expected_name:
-        raise SourceError(f"name is {data['scheme_name']!r}, expected {expected_name!r}")
+    # Groww uses either wording for the same plan and option.
+    expected_names = (f"{scheme.name} Direct Growth", f"{scheme.name} Direct Plan Growth")
+    if data["scheme_name"] not in expected_names:
+        raise SourceError(f"name is {data['scheme_name']!r}, expected {expected_names[0]!r}")
 
     warnings = []
     if data["closed_scheme"]:
@@ -269,8 +270,9 @@ def _holdings(rows: list[dict[str, Any]] | None) -> tuple[str | None, date | Non
     if len(days) != 1:
         raise SourceError("holdings have different dates")
     rows.sort(key=lambda row: -row["corpus_per"])
+    # Two decimals, as on the page; some pages' data has eight.
     largest = [
-        f"{_text(row, 'company_name')} ({_percent(Decimal(str(row['corpus_per'])))})"
+        f"{_text(row, 'company_name')} ({Decimal(str(row['corpus_per'])):.2f}%)"
         for row in rows[:TOP_HOLDINGS]
     ]
     return ", ".join(largest), days.pop()
@@ -320,7 +322,7 @@ def _expense_ratio_date(data: dict[str, Any], ratio: Decimal) -> date | None:
 
 
 def _risk(data: dict[str, Any], soup: BeautifulSoup) -> str:
-    # Never use nfo_risk: it disagrees with the page for three of the five schemes.
+    # Never use nfo_risk: it disagrees with the page for several schemes.
     risk = data["return_stats"][0]["risk"]
     risk = re.sub(r"\s+Riskometer$", "", risk.strip())
     if risk not in RISK_LABELS:

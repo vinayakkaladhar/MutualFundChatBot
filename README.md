@@ -1,6 +1,6 @@
 # Mutual Fund FAQ Assistant
 
-A facts-only assistant for questions about five HDFC mutual fund schemes.
+A facts-only assistant for questions about ten HDFC mutual fund schemes.
 
 > **Facts-only. No investment advice.**
 
@@ -32,7 +32,7 @@ You can also try it in a browser at http://127.0.0.1:8000/docs. http://127.0.0.1
 uv run python -m mf_faq.ingest
 ```
 
-Run this again to refresh the data. It fetches the approved pages in `corpus/sources.yaml`, checks them and builds `data/index.sqlite` (the facts), `data/chroma/` (a ChromaDB database of the embeddings used for searching) and `data/chunks.json` (a readable copy of all 85 chunks that the model can be given). The first run also downloads a free embedding model (about 65 MB) to `data/models/`; after that, embedding happens on this computer. Do not edit any of these by hand; the app will not start if they disagree. It takes about 15 seconds because it pauses between requests. If anything fails, the previous index stays in place and the command exits with an error.
+Run this again to refresh the data. It fetches the approved pages in `corpus/sources.yaml`, checks them and builds `data/index.sqlite` (the facts), `data/chroma/` (a ChromaDB database of the embeddings used for searching) and `data/chunks.json` (a readable copy of all 170 chunks that the model can be given). The first run also downloads a free embedding model (about 65 MB) to `data/models/`; after that, embedding happens on this computer. Do not edit any of these by hand; the app will not start if they disagree. It takes about 25 seconds because it pauses between requests. If anything fails, the previous index stays in place and the command exits with an error.
 
 To help the search understand more ways of asking, add phrases to `corpus/search_phrases.yaml` and run this again.
 
@@ -72,7 +72,7 @@ To load it once by hand, or to set up a new computer without contacting Groww:
 uv run --env-file .env python -m mf_faq.download
 ```
 
-Data comes only from the five Groww pages. The SEBI and HDFC entries are links shown to users; nothing is collected from them. The HDFC link stays out of the index until someone opens it in a browser and sets its `checked_on` date.
+Data comes only from the ten Groww pages. The SEBI and HDFC entries are links shown to users; nothing is collected from them. The HDFC link stays out of the index until someone opens it in a browser and sets its `checked_on` date.
 
 `tests/fixtures/pages/` holds only the fields the parser reads, not copies of Groww's pages. Do not add full copies: Groww's [terms restrict copying](docs/sources.md#groww-terms-of-use-risk).
 

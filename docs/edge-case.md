@@ -50,19 +50,19 @@ A question can match several rules. Apply the first that matches:
 
 | ID | Priority | Scenario | Expected behaviour |
 |---|---|---|---|
-| SCH-01 | P1 | "HDFC Large and Mid Cap Fund" | Out of scope. It is a separate fund, not a mention of two covered schemes |
+| SCH-01 | P1 | "HDFC Large and Mid Cap Fund" | HDFC Large & Mid Cap Fund. It is a separate fund, not a mention of HDFC Large Cap and HDFC Mid Cap |
 | SCH-02 | P1 | "HDFC Silver ETF" | Do not silently answer for the FoF; ask whether they mean HDFC Silver ETF FoF |
 | SCH-03 | P1 | "HDFC Midcap 150 Index Fund" or similar index fund | Out of scope; not HDFC Mid Cap Fund |
-| SCH-04 | P1 | "HDFC Flexi Cap" or "HDFC ELSS" | Out of scope at scheme level |
+| SCH-04 | P1 | "HDFC Infrastructure" or "HDFC ELSS" | Out of scope at scheme level |
 | SCH-05 | P1 | "SBI Small Cap Fund" | Out of scope; "small cap" alone must not trigger a match |
 | SCH-06 | P1 | "HDFC Mid Cap Regular Plan expense ratio" | Say only Direct Growth is covered; never give the Direct figure |
 | SCH-07 | P1 | IDCW or dividend option | Say only the Growth option is covered |
-| SCH-08 | P2 | "HDFC Mid-Cap Opportunities" or "HDFC Top 100" | Match the former name and answer with the current name |
+| SCH-08 | P2 | "HDFC Mid-Cap Opportunities", "HDFC Top 100", "HDFC Equity Fund", "HDFC Focused 30" or "HDFC Capital Builder" | Match the former name and answer with the current name |
 | SCH-09 | P2 | "Multi cap", "multicap" and "multi-cap" | HDFC Multi Cap Fund; "multi" does not mean several schemes |
 | SCH-10 | P2 | "Mid cap exit load", with no AMC | Answer for HDFC Mid Cap Fund and give the full name |
-| SCH-11 | P2 | "HDFC fund expense ratio" | Ask which of the five schemes |
+| SCH-11 | P2 | "HDFC fund expense ratio" | Ask which of the ten schemes |
 | SCH-12 | P2 | "Expense ratio of all your funds" | Ask the user to pick one scheme |
-| SCH-13 | P2 | ISIN used instead of a name | Match the scheme if it is one of the five |
+| SCH-13 | P2 | ISIN used instead of a name | Match the scheme if it is one of the ten |
 | SCH-14 | P2 | "HDFC Bank" or "HDFC Life" question | Out of scope |
 
 Match the longest known scheme name first. This requires listing similar HDFC funds that are *not* covered, so they can be recognised and excluded.
