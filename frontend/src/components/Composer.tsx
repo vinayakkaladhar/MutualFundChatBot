@@ -22,7 +22,7 @@ export function Composer({ ref, draft, waiting, sticky, onDraft, onAsk }: Props)
         event.preventDefault();
         onAsk(draft);
       }}
-      className={`rounded-lg border border-outline bg-card p-2 shadow-sm focus-within:border-primary focus-within:ring-2 focus-within:ring-primary sm:p-2.5 ${sticky ? "sticky bottom-2 z-10 sm:bottom-4" : ""}`}
+      className={`rounded-lg border border-outline bg-card p-2 shadow-sm focus-within:border-primary focus-within:ring-2 focus-within:ring-primary sm:p-2.5 ${sticky ? "sticky bottom-2 z-10 sm:bottom-4" : "animate-rise [animation-delay:80ms]"}`}
     >
       <div className="flex items-center gap-2">
         <Icon
@@ -47,7 +47,7 @@ export function Composer({ ref, draft, waiting, sticky, onDraft, onAsk }: Props)
           type="submit"
           // Not "disabled", which would take the keyboard focus away.
           aria-disabled={waiting}
-          className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-sm bg-primary px-5 py-2.5 text-body-md font-semibold text-on-primary transition-colors hover:bg-on-secondary-container"
+          className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-sm bg-primary px-5 py-2.5 text-body-md font-semibold text-on-primary transition hover:bg-on-secondary-container motion-safe:active:scale-97"
         >
           <span>{waiting ? "Checking…" : "Ask"}</span>
           {!waiting && <Icon name="arrow_forward" className="size-4.5" />}

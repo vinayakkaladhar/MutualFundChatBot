@@ -50,6 +50,33 @@
       transform: translateY(4px);
     }
   }
+  /* "backwards" hides each part until its turn. */
+  --animate-rise: rise 450ms cubic-bezier(0.2, 0, 0, 1) backwards;
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+  }
+  --animate-drift: drift 16s ease-in-out infinite alternate;
+  @keyframes drift {
+    to {
+      transform: translate(14vmax, 8vmax) scale(1.12);
+    }
+  }
+  --animate-think: think 1.2s ease-in-out infinite;
+  @keyframes think {
+    0%,
+    60%,
+    100% {
+      opacity: 0.3;
+      transform: none;
+    }
+    30% {
+      opacity: 1;
+      transform: translateY(-3px);
+    }
+  }
 }
 
 @layer base {
@@ -72,7 +99,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-message {
+  .animate-message,
+  .animate-rise,
+  .animate-drift,
+  .animate-think {
     animation: none;
   }
 }

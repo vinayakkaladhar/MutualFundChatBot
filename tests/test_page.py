@@ -86,6 +86,10 @@ def text(page):
     return answer(page).locator("[data-part=text]")
 
 
+def open_navs(page):
+    page.get_by_text("See the latest NAVs of all 10 funds").click()
+
+
 def navs(page):
     return page.get_by_role("list", name="NAV").get_by_role("button")
 
@@ -106,6 +110,8 @@ def fake_reply(page, **options):
 def test_required_elements(page):
     expect(page.get_by_text(DISCLAIMER, exact=True)).to_be_visible()
     expect(page.get_by_role("heading", name="Welcome")).to_be_visible()
+    expect(navs(page)).to_have_count(0)  # Until they are opened
+    open_navs(page)
     for scheme in REGISTRY.schemes:
         name = scheme.name.removeprefix("HDFC ").removesuffix(" Fund")
         expect(navs(page).filter(has_text=re.compile(rf"^{re.escape(name)}₹"))).to_be_visible()
@@ -116,6 +122,7 @@ def test_required_elements(page):
 
 
 def test_navs_are_the_stored_ones(page):
+    open_navs(page)
     expect(page.get_by_text("NAV (24 Dec 2026):")).to_be_visible()
     assert navs(page).all_text_contents() == [
         "Mid Cap₹230.813",
@@ -155,7 +162,7 @@ def test_questions_work_when_the_scheme_list_does_not_load(page):
     page.route("**/api/schemes", lambda route: route.fulfill(status=500))
     page.reload()
 
-    expect(navs(page)).to_have_count(0)
+    expect(page.get_by_text("See the latest NAVs")).to_have_count(0)
     ask(page, "exit load of HDFC Mid Cap")
     expect(answer(page)).to_contain_text("within 1 year")
 
@@ -315,6 +322,7 @@ def test_waiting_is_shown_and_a_second_question_is_not_sent(page):
     button = page.get_by_role("button", name="Checking…")
     expect(button).to_have_attribute("aria-disabled", "true")
     button.click(force=True)
+    open_navs(page)
     navs(page).first.click(force=True)
     assert len(waiting) == 1
     waiting[0].continue_()
@@ -357,6 +365,37 @@ def test_every_screen_size(page, width):
     page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
     expect(page.get_by_text(DISCLAIMER, exact=True)).to_be_in_viewport(ratio=1)
     assert page.evaluate("document.documentElement.scrollWidth") <= width
+
+
+def test_glow_is_only_behind_the_welcome_screen(page):
+    glow = page.locator("[data-part=glow]")
+    expect(glow).to_be_visible()
+
+    ask(page, "Exit load of HDFC Mid Cap")
+    expect(glow).to_have_count(0)
+    page.get_by_role("button", name="Clear conversation").click()
+    expect(glow).to_be_visible()
+
+
+@pytest.mark.parametrize(("motion", "moving"), [("no-preference", True), ("reduce", False)])
+def test_nothing_moves_for_people_who_ask_for_that(browser, address, motion, moving):
+    context = browser.new_context(reduced_motion=motion)
+    page = context.new_page()
+    page.goto(address)
+    expect(examples(page).first).to_be_visible()
+    name = (
+        page.get_by_role("list", name="Example questions")
+        .locator("li")
+        .first.evaluate("element => getComputedStyle(element).animationName")
+    )
+    assert (name != "none") == moving
+
+    glow = page.locator("[data-part=glow]")
+    page.wait_for_timeout(700)  # Until the rest of the page has settled
+    before = glow.screenshot()
+    page.wait_for_timeout(700)
+    assert (glow.screenshot() != before) == moving
+    context.close()
 
 
 def test_without_javascript(browser, address):

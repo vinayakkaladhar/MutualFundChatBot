@@ -106,7 +106,18 @@ export function Thread({ exchanges, schemes }: { exchanges: Exchange[]; schemes:
           {reply ? (
             <ReplyCard reply={reply} schemes={schemes} />
           ) : (
-            <p className="text-body-md text-on-surface-variant">Checking the facts…</p>
+            <p className="flex animate-message items-center gap-2.5 text-body-md text-on-surface-variant">
+              <span className="flex gap-1" aria-hidden="true">
+                {[0, 150, 300].map((delay) => (
+                  <span
+                    key={delay}
+                    className="size-1.5 animate-think rounded-full bg-primary"
+                    style={{ animationDelay: `${delay}ms` }}
+                  />
+                ))}
+              </span>
+              Checking the facts…
+            </p>
           )}
         </div>
       ))}

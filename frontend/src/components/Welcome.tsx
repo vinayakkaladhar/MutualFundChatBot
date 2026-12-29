@@ -2,7 +2,7 @@ import { Icon } from "./Icon";
 
 export function Welcome() {
   return (
-    <section aria-label="Welcome" className="flex flex-col items-center gap-2.5 text-center">
+    <section aria-label="Welcome" className="flex animate-rise flex-col items-center gap-2.5 text-center">
       <p className="inline-flex items-center gap-2 rounded-full border border-outline-variant bg-container px-3 py-1 text-label-md font-medium text-on-surface-variant">
         <Icon name="candlestick_chart" className="size-4 text-primary" />
         <span>HDFC Mutual Fund · Facts from Groww</span>

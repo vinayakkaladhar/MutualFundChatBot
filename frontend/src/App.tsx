@@ -4,6 +4,7 @@ import { ask, getSchemes, type Reply, type Scheme } from "./api";
 import { Composer } from "./components/Composer";
 import { Examples } from "./components/Examples";
 import { Footer } from "./components/Footer";
+import { Glow } from "./components/Glow";
 import { Header } from "./components/Header";
 import { Thread, type Exchange } from "./components/Thread";
 import { Welcome } from "./components/Welcome";
@@ -64,6 +65,7 @@ export function App() {
   const started = exchanges.length > 0;
   return (
     <div className="flex min-h-dvh flex-col">
+      {!started && <Glow />}
       <Header onReset={reset} />
       <main
         className={`mx-auto flex w-full max-w-3xl flex-1 flex-col gap-6 px-4 py-6 sm:px-6 sm:py-10 ${started ? "" : "justify-center"}`}
@@ -79,7 +81,7 @@ export function App() {
           onAsk={send}
         />
         {!started && <Examples waiting={waiting} onAsk={send} />}
-        <Footer schemes={schemes} waiting={waiting} onAsk={send} />
+        <Footer schemes={schemes} waiting={waiting} rising={!started} onAsk={send} />
       </main>
     </div>
   );

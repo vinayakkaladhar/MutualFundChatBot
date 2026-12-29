@@ -20,13 +20,17 @@ interface Props {
 export function Examples({ waiting, onAsk }: Props) {
   return (
     <ul aria-label="Example questions" className="grid gap-3 md:grid-cols-3">
-      {EXAMPLES.map(({ topic, question }) => (
-        <li key={question} className="flex">
+      {EXAMPLES.map(({ topic, question }, position) => (
+        <li
+          key={question}
+          className="flex animate-rise"
+          style={{ animationDelay: `${160 + position * 70}ms` }}
+        >
           <button
             type="button"
             aria-disabled={waiting}
             onClick={() => onAsk(question)}
-            className="group flex w-full flex-col gap-3 rounded-md border border-outline-variant bg-card p-4 text-left transition-colors hover:border-primary hover:bg-container-low"
+            className="group flex w-full flex-col gap-3 rounded-md border border-outline-variant bg-card p-4 text-left transition hover:border-primary hover:bg-container-low hover:shadow-md motion-safe:hover:-translate-y-0.5 motion-safe:active:translate-y-0"
           >
             <span className="flex w-full items-center justify-between gap-2">
               <span className="text-[11px] font-semibold tracking-wider text-primary uppercase">

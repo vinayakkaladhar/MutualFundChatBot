@@ -319,7 +319,8 @@ Privacy and clarification messages are prompts for new input rather than answers
 
 ### Page contents
 
-- Welcome message, and a row naming the ten schemes covered with their NAV and its date, read from `GET /api/schemes`. Choosing one asks for that NAV
+- Welcome message over a slow, pale glow, which stops for people who prefer reduced motion
+- A button that opens the list of the ten schemes covered, with their NAV and its date, read from `GET /api/schemes`. Choosing one asks for that NAV
 - Disclaimer that is always visible: **"Facts-only. No investment advice."**
 - Three clickable examples:
   - "What is the expense ratio and exit load of HDFC Mid Cap Fund?"
